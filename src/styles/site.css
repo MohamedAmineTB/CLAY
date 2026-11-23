@@ -1,0 +1,32 @@
+/* Tailwind v4 without preflight: the prototype ships its own reset (app.css), and
+   preflight would remove link underlines and change inline-SVG display. */
+@layer theme, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
+
+@theme {
+  --color-ink: #111;
+  --color-green: #0e6b57;
+  --color-green-hover: #0a5242;
+  --color-mint: #5fd3a8;
+  --color-amber: #c97a2b;
+  --color-amber-bg: #fbeedd;
+  --color-amber-ink: #8a4a0e;
+  --color-teal: #1f6f78;
+  --color-brick: #b5653f;
+  --color-blue: #1a4f91;
+  --color-blue-bg: #e5eefa;
+  --color-red: #b3261e;
+  --color-muted: #5d6270;
+  --color-muted-2: #666b74;
+  --color-hair: #dcdee2;
+  --color-wash: #f4f6f5;
+  --color-l1: #fafbfa;
+  --color-yellow: #d99a17;
+  --color-orange: #e2622b;
+  --font-display: var(--font-anton), Anton, Impact, sans-serif;
+  --font-sans: var(--font-archivo), Archivo, system-ui, sans-serif;
+  --font-mono: var(--font-jbm), 'JetBrains Mono', ui-monospace, monospace;
+}
+
+@import './app.css';

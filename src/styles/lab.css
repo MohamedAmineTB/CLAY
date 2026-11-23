@@ -1,0 +1,14 @@
+/* Ported verbatim from design-reference/lab.html (font names point at next/font). */
+/* Scoped under .pg-lab (scripts/scope-page-css.mjs). */
+.pg-lab .qtabs{display:flex;gap:6px;padding:10px 12px 0;background:var(--l1);border-bottom:1px solid var(--hair);overflow-x:auto}
+.pg-lab .qtabs button{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 14px;font-weight:600;color:var(--muted2);border-bottom:3px solid transparent;white-space:nowrap}
+.pg-lab .qtabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--g)}
+.pg-lab .prev{border:1.5px solid var(--ink);border-radius:12px;overflow:hidden;margin-top:8px}
+.pg-lab .prev .hd{padding:12px 16px;border-bottom:1px solid var(--hair);background:var(--l1);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13.5px}
+.pg-lab .prev .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.pg-lab .prev .g>div{padding:12px 16px;border-bottom:1px solid var(--hair);border-right:1px solid var(--hair)}
+.pg-lab .prev .k{font-size:13px;color:var(--muted2)}
+.pg-lab .prev .v{font-family:var(--font-anton),Anton,Impact,sans-serif;font-size:24px;line-height:1.1;margin-top:2px}
+.pg-lab .prev .vd{padding:12px 16px;font-weight:700}
+.pg-lab .acts2{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+

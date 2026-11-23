@@ -1,0 +1,23 @@
+/* Ported verbatim from design-reference/shop.html (font names point at next/font). */
+/* Scoped under .pg-shop (scripts/scope-page-css.mjs). */
+.pg-shop .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:28px 22px;padding:22px}
+.pg-shop .prod{display:flex;flex-direction:column;gap:10px}
+.pg-shop .visbox{overflow:hidden;position:relative;border-radius:10px}
+.pg-shop .visbox .tag{position:absolute;left:10px;top:10px;background:#fff}
+.pg-shop .prod h3{font-family:var(--font-anton),Anton,Impact,sans-serif;font-weight:400;font-size:26px;line-height:1.05;text-transform:uppercase}
+.pg-shop .prod .by{font-size:14px;color:var(--muted2)}
+.pg-shop .prod .price{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;border-top:1px solid #eceef0;padding-top:8px}
+.pg-shop .cart{position:sticky;top:96px}
+.pg-shop .line{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center;padding:14px 0;border-bottom:1px solid #eceef0}
+.pg-shop .qty{display:inline-flex;align-items:center;border:1.5px solid #c9ccd2;border-radius:999px}
+.pg-shop .qty button{width:40px;height:40px;font-size:18px;border-radius:999px}
+.pg-shop .qty button:hover{background:var(--wash)}
+.pg-shop .qty span{min-width:30px;text-align:center;font-weight:600}
+.pg-shop .reuse{font-family:var(--font-anton),Anton,Impact,sans-serif;font-size:clamp(42px,4vw,56px);line-height:1;color:var(--g)}
+@media (max-width:1000px){.pg-shop .cart{position:relative;top:0}
+}
+.pg-shop .qfab{display:none}
+@media (max-width:1000px){.pg-shop .qfab.on{display:inline-flex;position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:60;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.pg-shop .toast{bottom:84px}
+}
+

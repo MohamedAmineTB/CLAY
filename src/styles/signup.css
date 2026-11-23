@@ -1,0 +1,40 @@
+/* Ported verbatim from design-reference/signup.html (font names point at next/font). */
+/* Scoped under .pg-signup (scripts/scope-page-css.mjs). */
+.pg-signup .step[hidden]{display:none!important}
+.pg-signup .su{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start;padding:clamp(32px,5vw,64px) 0}
+.pg-signup .su .card{flex:999 1 520px;min-width:0;border:1px solid var(--hair);border-radius:16px;padding:clamp(22px,3vw,34px);background:#fff}
+.pg-signup .su aside{flex:1 1 300px;min-width:0}
+.pg-signup .su h1{font-family:var(--font-anton),Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(38px,4.4vw,56px);line-height:1.05}
+.pg-signup .prog{list-style:none;display:flex;gap:6px;margin:18px 0 26px;flex-wrap:wrap}
+.pg-signup .prog li{flex:1 1 90px;font-size:13px;color:var(--muted2);padding-top:10px;border-top:4px solid var(--hair)}
+.pg-signup .prog li.on{color:var(--ink);font-weight:600;border-top-color:var(--g)}
+.pg-signup .prog li.done{border-top-color:var(--g)}
+.pg-signup .roles2{display:grid;gap:10px}
+.pg-signup .rc{display:flex;gap:14px;align-items:flex-start;padding:16px;border:1.5px solid var(--hair);border-radius:12px;cursor:pointer;transition:border-color .2s,background .2s}
+.pg-signup .rc:hover{border-color:var(--ink)}
+.pg-signup .rc input{width:20px;height:20px;margin-top:3px;accent-color:var(--g);flex:none}
+.pg-signup .rc:has(input:checked){border-color:var(--g);background:#f1f8f5}
+.pg-signup .rc b{display:block;font-size:16px}
+.pg-signup .rc small{display:block;color:var(--muted2);font-size:14px;margin-top:2px}
+.pg-signup .docs{display:grid;gap:12px}
+.pg-signup .doc{border:1.5px dashed #c9ccd2;border-radius:12px;padding:14px 16px}
+.pg-signup .doc label{font-weight:600;font-size:15px;display:block}
+.pg-signup .doc small{display:block;color:var(--muted2);font-size:13.5px;margin:2px 0 8px}
+.pg-signup .doc input[type=file]{font:inherit;font-size:14px;max-width:100%}
+.pg-signup .doc.bad{border-color:var(--red)}
+.pg-signup .chk{display:flex;gap:12px;align-items:flex-start;font-size:15px}
+.pg-signup .chk input{width:20px;height:20px;margin-top:2px;accent-color:var(--g);flex:none}
+.pg-signup .foot2{display:flex;justify-content:space-between;gap:10px;margin-top:26px;flex-wrap:wrap}
+.pg-signup .levels{border-top:2px solid var(--ink)}
+.pg-signup .levels div{padding:14px 0;border-bottom:1px solid var(--hair)}
+.pg-signup .levels b{display:block}
+.pg-signup .levels p{color:var(--muted2);font-size:14.5px;margin-top:4px;line-height:1.45}
+.pg-signup .code{font-family:var(--font-jbm),'JetBrains Mono',ui-monospace,monospace;letter-spacing:.4em;font-size:22px!important;text-align:center}
+.pg-signup .done{display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.pg-signup .tl{list-style:none;border-left:3px solid var(--hair);padding-left:18px;display:grid;gap:14px}
+.pg-signup .tl li{position:relative}
+.pg-signup .tl li::before{content:"";position:absolute;left:-26px;top:4px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hair)}
+.pg-signup .tl li.ok::before{background:var(--g);border-color:var(--g)}
+.pg-signup .tl li.now::before{border-color:var(--amber)}
+.pg-signup .tl small{display:block;color:var(--muted2)}
+

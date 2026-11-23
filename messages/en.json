@@ -1,0 +1,1011 @@
+{
+  "meta": {
+    "homeTitle": "C.L.A.Y. — From the oil field to the brick",
+    "homeDescription": "C.L.A.Y. connects oil companies, certified labs and builders, so drill cuttings and oily sludge become bricks instead of buried pits.",
+    "loginTitle": "Sign in — C.L.A.Y.",
+    "signupTitle": "Create a company account — C.L.A.Y."
+  },
+  "common": {
+    "logoAria": "C.L.A.Y. home",
+    "tagline": "From the oil field to the brick",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "mainNav": "Main",
+    "footerNav": "Footer",
+    "nav": {
+      "home": "Home",
+      "company": "Oil companies",
+      "lab": "Labs",
+      "shop": "Shop",
+      "impact": "Impact"
+    },
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "signedInAs": "Signed in as",
+    "verified": "✓ Verified",
+    "pending": "Not verified",
+    "switchLang": "Passer en français",
+    "otherLangShort": "FR",
+    "footer": "C.L.A.Y. · From the oil field to the brick · Hackathon demo, sample data",
+    "notFoundTitle": "Page not found.",
+    "notFoundText": "This page doesn't exist or was moved. Check the address, or go back to the home page.",
+    "notFoundHome": "Go to the home page",
+    "forgot": "Forgot your password?"
+  },
+  "home": {
+    "nav": {
+      "how": "How it works",
+      "about": "Why it matters",
+      "start": "Get started",
+      "signIn": "Sign in",
+      "otherLang": "Français"
+    },
+    "over": "From the oil field to the brick",
+    "hl": [
+      "Turn the",
+      "waste into",
+      "walls"
+    ],
+    "lede": "C.L.A.Y. connects oil companies, certified labs and builders, so drill cuttings and oily sludge become bricks instead of buried pits.",
+    "getStarted": "Get started",
+    "seeHow": "See how it works",
+    "rolesQ": {
+      "im": "I'm",
+      "company": "an oil company",
+      "lab": "a lab or recycler",
+      "builder": "a builder"
+    },
+    "scrollHint": "Scroll to see how it works",
+    "swipeHint": "Swipe up to see how it works",
+    "pause": "Pause animation",
+    "play": "Play animation",
+    "pins": [
+      "Drill cuttings",
+      "Lab test",
+      "Bricks"
+    ],
+    "statsAria": "Why it matters",
+    "iso": {
+      "aria": "Isometric view of an oil field: a lined waste pit, a pump jack, storage tanks, a lab, a treatment unit and pallets of bricks, with trucks on the roads and a route marked C, L, A, Y",
+      "c": "Waste pit",
+      "l": "Lab test",
+      "a": "Treatment",
+      "y": "Bricks"
+    },
+    "big": [
+      "We take",
+      "the waste.",
+      "You get",
+      "the walls."
+    ],
+    "intro": [
+      "Every oil well leaves behind tons of drill cuttings, drilling mud and oily sludge. Most of it is treated and buried.",
+      "C.L.A.Y. sends it to certified labs instead. They test it and treat it, recyclers turn it into bricks, blocks and road base, and builders buy the result, with every batch tracked from the well site to the wall."
+    ],
+    "nums": [
+      "Oily sludge produced by the industry each year (estimate)",
+      "Of the sand in test blocks replaced by treated drill cuttings",
+      "Oil left in cuttings after thermal desorption",
+      "Partners on one platform: oil companies, labs and builders",
+      "Batch tracking, from the well site to the wall"
+    ],
+    "src": "Figures from published research: an industry estimate of global oily sludge; sandcrete tests with treated cuttings (Mohammed & Cheeseman, 2011); a life-cycle study of drilling mud in Algeria (2011).",
+    "howT": [
+      "Four letters,",
+      "four steps."
+    ],
+    "howL": "Every batch of oil waste on C.L.A.Y. goes through the same path. Nobody skips the lab.",
+    "steps": [
+      {
+        "h": "Collect",
+        "p": "Oil companies list their drill cuttings, drilling mud or oily sludge, with the amount and the site."
+      },
+      {
+        "h": "Lab-test",
+        "p": "A certified lab checks how much oil and how many heavy metals are left before anything moves."
+      },
+      {
+        "h": "Approve",
+        "p": "The lab signs a certificate that says what the batch can safely become, or that it can't be reused."
+      },
+      {
+        "h": "Yield",
+        "p": "Recyclers turn it into bricks, blocks and road base, and builders buy them in the shop."
+      }
+    ],
+    "processAria": "The process",
+    "giant": "Field to brick",
+    "rig": {
+      "aria": "A barrel pours oil waste into a treatment unit, which turns it into bricks stacked on a pallet",
+      "treatment": "TREATMENT",
+      "unit": "UNIT 01",
+      "oilWaste": "OIL WASTE",
+      "labOk": "LAB OK"
+    },
+    "lead": [
+      "Everything your",
+      "waste needs.",
+      "One platform."
+    ],
+    "ps": [
+      "From the well site to the building site, C.L.A.Y. handles collection, lab testing, treatment and sale.",
+      "One platform means one partner for oil companies, a steady supply for recyclers and certified materials for builders."
+    ],
+    "cards": [
+      {
+        "h": [
+          "Drill",
+          "cuttings"
+        ],
+        "p": "Rock fragments from drilling, cleaned and graded into aggregate for blocks and paving."
+      },
+      {
+        "h": [
+          "Oily",
+          "sludge"
+        ],
+        "p": "Tank bottoms and separator sludge, treated to recover the oil and stabilise the solids."
+      },
+      {
+        "h": [
+          "Drilling",
+          "mud"
+        ],
+        "p": "Water- and oil-based muds, separated so the fluid is reused and the solids are recycled."
+      },
+      {
+        "h": [
+          "Lab",
+          "certificates"
+        ],
+        "p": "Every batch tested for oil content and heavy metals before it leaves the field."
+      },
+      {
+        "h": [
+          "Bricks",
+          "& blocks"
+        ],
+        "p": "Certified building materials sold to builders, with the full history of each batch."
+      }
+    ],
+    "startT": "Start here.",
+    "startL": {
+      "before": "Pick what describes you. Each path has one main job, so you're never lost. New companies ",
+      "link": "create an account",
+      "after": "; we check every company before it can list waste or sign certificates."
+    },
+    "roles": [
+      {
+        "h": "I work for an oil company",
+        "p": "List the waste from your wells and refineries, then follow each truck until it becomes bricks.",
+        "cta": "List your waste"
+      },
+      {
+        "h": "I run a lab or recycling plant",
+        "p": "Find waste near your plant, test it, sign certificates and sell what you make.",
+        "cta": "Find waste near you"
+      },
+      {
+        "h": "I'm a builder",
+        "p": "Buy certified bricks, blocks and road base, and see where every batch came from.",
+        "cta": "Shop materials"
+      }
+    ],
+    "footer": "C.L.A.Y. · From the oil field to the brick · Hackathon project",
+    "footNav": {
+      "company": "Oil companies",
+      "lab": "Labs",
+      "shop": "Shop",
+      "impact": "Impact",
+      "otherLang": "Français"
+    }
+  },
+  "auth": {
+    "title": "Sign in.",
+    "lede": "Use the email of your company account.",
+    "email": "Work email",
+    "pw": "Password",
+    "submit": "Sign in",
+    "create": "Create a company account",
+    "forgot": "Forgot your password?",
+    "emailMsg": "Enter your work email.",
+    "pwMsg": "Enter your password.",
+    "errInvalid": "That email and password don’t match an account. Check both, or <link>create a company account</link>.",
+    "errRate": "Too many sign-in attempts. Wait a minute, then try again.",
+    "errMissing": "Enter your work email and password."
+  },
+  "account": {
+    "over": "Your account",
+    "title": "Account",
+    "company": "Company",
+    "role": "Role",
+    "status": {
+      "verified": "✓ Verified",
+      "pending": "Not verified",
+      "rejected": "Not approved",
+      "suspended": "Suspended"
+    },
+    "email": "Signed in as",
+    "roles": {
+      "oil_company": "Oil company",
+      "lab": "Lab or recycler",
+      "builder": "Builder"
+    },
+    "goArea": "Go to your area",
+    "signOut": "Sign out"
+  },
+  "labels": {
+    "status": {
+      "waiting_lab": "Waiting for lab",
+      "certified": "Certified",
+      "recycler_found": "Recycler found",
+      "on_the_road": "On the road",
+      "at_plant": "At the plant",
+      "recycled": "Recycled",
+      "disposal": "Safe disposal"
+    },
+    "waste": {
+      "cuttings_obm": "Drill cuttings, oil-based mud",
+      "cuttings_wbm": "Drill cuttings, water-based mud",
+      "drilling_mud": "Drilling mud",
+      "sludge_tank_bottoms": "Oily sludge, tank bottoms",
+      "sludge_separator": "Oily sludge, separator"
+    },
+    "metals": {
+      "within": "Within limits",
+      "above": "Above limits"
+    },
+    "treatment": {
+      "thermal_desorption": "Thermal desorption",
+      "solidification": "Solidification and stabilisation",
+      "bioremediation": "Bioremediation"
+    },
+    "use": {
+      "bricks": "Non-fired bricks",
+      "blocks": "Concrete blocks",
+      "paving": "Paving",
+      "road_base": "Road base",
+      "none": "Nothing: send to safe disposal"
+    },
+    "useShort": {
+      "bricks": "Bricks",
+      "blocks": "Blocks",
+      "paving": "Paving",
+      "road_base": "Road base",
+      "none": "Not reusable"
+    },
+    "category": {
+      "brick": "Bricks",
+      "block": "Blocks",
+      "pave": "Paving",
+      "road": "Road base"
+    },
+    "notTested": "Not tested",
+    "sample": "Sample data"
+  },
+  "gate": {
+    "signinTitle": "Sign in to continue.",
+    "signinText": "This area is only for verified {area}.",
+    "wrongTitle": "Not your area.",
+    "wrongText": "This area is for {area}. You're signed in as: {role}.",
+    "goArea": "Go to your area",
+    "signIn": "Sign in",
+    "create": "Create a company account",
+    "why": "Why? Anyone can type “I’m an oil company”. We check every account against the commercial register before it can list waste or sign certificates.",
+    "area": {
+      "company": "oil companies",
+      "lab": "labs and recyclers",
+      "any": "oil companies and labs",
+      "admin": "the C.L.A.Y. team"
+    },
+    "role": {
+      "oil_company": "oil company",
+      "lab": "lab or recycler",
+      "builder": "builder"
+    },
+    "pendingB": "Your account is not verified yet.",
+    "pendingT": "You can look around, but listing waste, accepting jobs, signing certificates and requesting quotes unlock once we confirm your documents. Add them from your account page.",
+    "pendingLink": "Go to your account",
+    "needVerified": "Available once your account is verified.",
+    "error": "Something went wrong. Try again in a moment."
+  },
+  "company": {
+    "over": "Oil companies · {name}",
+    "h1": "Your waste.",
+    "lede": "Every batch you've listed, and where it is now. List new waste in a minute and a certified lab is asked to test it.",
+    "listNew": "List new waste",
+    "guideAria": "How it works for oil companies",
+    "guide": [
+      [
+        "List your waste",
+        "Type, amount and site."
+      ],
+      [
+        "A lab tests it",
+        "You get a certificate."
+      ],
+      [
+        "Follow the trucks",
+        "Until it becomes bricks."
+      ]
+    ],
+    "batches": "Your batches",
+    "searchLabel": "Search batches",
+    "searchPh": "Search by batch, waste type or site",
+    "filterAria": "Show batches by status",
+    "fAll": "All",
+    "fWait": "Waiting for lab",
+    "fMoving": "On the move",
+    "fDone": "Recycled",
+    "th": [
+      "Batch",
+      "Waste",
+      "Amount",
+      "Site",
+      "Status",
+      "Action"
+    ],
+    "view": "View batch",
+    "emptyB": "No batches match",
+    "emptyT": "Try another word or show all batches.",
+    "showAll": "Show all batches",
+    "noneB": "No batches yet",
+    "noneT": "List your first waste batch and a certified lab near your site is asked to test it.",
+    "summary": "<b>{n}</b> batches · <b>{m}</b> on the move · <b>{t} t</b> recycled",
+    "sheetH": "List new waste",
+    "sheetP": "A certified lab near your site is asked to test it.",
+    "closeX": "Close without listing",
+    "wt": "Waste type",
+    "wtMsg": "Choose the type of waste.",
+    "wtChoose": "Choose a type",
+    "qt": "Amount in tons",
+    "qtMsg": "Enter the amount in tons, like 120.",
+    "qtPh": "e.g. 120",
+    "qtHelp": "A rough number is fine. The truck scale gives the exact weight.",
+    "st": "Site",
+    "stMsg": "Enter the field and well, or the refinery.",
+    "stPh": "e.g. Field A, well 14",
+    "dt": "Ready for pickup from",
+    "nt": "Notes for the lab",
+    "ntPh": "Storage, truck access, earlier analysis…",
+    "optional": "(optional)",
+    "cancel": "Cancel",
+    "submit": "List waste",
+    "toast": "{id} listed. A lab has been asked to test it.",
+    "numMsg": "Enter a number above 0, like 120.",
+    "maxMsg": "Enter a number up to {max}."
+  },
+  "batch": {
+    "crumb": "Your waste",
+    "crumbLab": "Your jobs",
+    "h1": "Batch",
+    "viewCert": "View certificate",
+    "copy": "Copy batch number",
+    "copied": "Batch number {id} copied.",
+    "copyFail": "Batch number: {id}",
+    "ledeFrom": "From {site}.",
+    "ledeLab": "Tested by {lab}.",
+    "ledeWaiting": "Waiting for a lab to accept it.",
+    "whereNow": "Where it is now",
+    "stepOf": "Step {n} of 6",
+    "steps": {
+      "listed": "Listed",
+      "lab_tested": "Lab tested",
+      "recycler_found": "Recycler found",
+      "on_the_road": "On the road",
+      "at_plant": "At the plant",
+      "recycled": "Recycled"
+    },
+    "stepText": {
+      "listed": "{q} t at {site}",
+      "lab_tested": "Certified for {use}",
+      "recycler_found": "{lab}",
+      "on_the_road": "{n} truck loads",
+      "at_plant": "Weighed and treated",
+      "recycled": "Bricks in the shop"
+    },
+    "today": "Today",
+    "expected": "Not yet",
+    "next": {
+      "certified": "Mark as on the road",
+      "on_the_road": "Mark as at the plant",
+      "at_plant": "Mark as recycled"
+    },
+    "trucks": "Truck loads",
+    "trucksPh": "e.g. 5",
+    "advanced": "{id} updated.",
+    "certH": "Lab certificate",
+    "certSigned": "Signed by the lab",
+    "certNone": "No certificate yet. The lab signs one after testing the batch.",
+    "certificate": "Certificate",
+    "testedBy": "Tested {date} by {lab}",
+    "oilBefore": "Oil before treatment",
+    "oilAfter": "Oil after treatment",
+    "metals": "Heavy metals",
+    "treatment": "Treatment",
+    "limit": "Limit [legal limit] % · <strong>check pending</strong>",
+    "limitAria": "Legal limit not confirmed yet",
+    "standard": "Each metal checked against [standard]",
+    "safe": "Safe to use in {use}",
+    "unsafe": "Not safe to reuse. Sent to safe disposal.",
+    "signedBy": "Signed by {name}.",
+    "seal": "C.L.A.Y.<br>CERTIFIED",
+    "pdf": "Download certificate (PDF)",
+    "details": "Details",
+    "amount": "Amount",
+    "truckLoads": "Truck loads",
+    "distance": "Distance",
+    "recycler": "Recycler",
+    "becomes": "Becomes",
+    "price": "Price",
+    "priceVal": "[YOUR PRICE]",
+    "passH": "Brick passport",
+    "passHint": "Follows the bricks from this batch, inspired by the EU digital product passport idea",
+    "passFor": "Passport for bricks made from this batch",
+    "passNone": "The passport is created when the lab certifies the batch for reuse.",
+    "recycled": "Recycled content",
+    "source": "Source batch",
+    "labCert": "Lab certificate",
+    "madeBy": "Made by",
+    "status": "Status",
+    "passStatus": {
+      "waiting_production": "Waiting for production",
+      "produced": "Produced",
+      "active": "Active"
+    },
+    "who": "Who sees what",
+    "acc": [
+      [
+        "Anyone with the QR code",
+        "Waste type, lab verdict, recycled content, the route from well to wall"
+      ],
+      [
+        "Verified partners only",
+        "Exact well location, full lab report, prices and amounts"
+      ],
+      [
+        "Can edit",
+        "Only the lab (results) and the recycler (production). Every change is logged."
+      ]
+    ],
+    "qrAria": "QR code that opens the public brick passport",
+    "outH": "Out of the pit.",
+    "seeImpact": "See all impact",
+    "kept": "Kept out of landfill and waste pits",
+    "willBe": "Bricks it will become",
+    "co2": "CO₂ avoided (estimate)",
+    "notFound": "This batch does not exist, or you are not allowed to see it."
+  },
+  "lab": {
+    "tabsAria": "Lab pages",
+    "tabJobs": "Your jobs",
+    "tabFind": "Find waste",
+    "tabProducts": "Your products",
+    "over": "Labs and recyclers · {name}",
+    "h1": "Your jobs.",
+    "lede": "Oil companies ask you to test their waste. Accept a request, then sign a certificate once the batch is at your plant.",
+    "findMore": "Find more waste",
+    "guideAria": "How it works for labs",
+    "guide": [
+      [
+        "Accept a request",
+        "The trucks are booked for you."
+      ],
+      [
+        "Test the batch",
+        "Oil content and heavy metals."
+      ],
+      [
+        "Issue the certificate",
+        "Then make and sell products."
+      ]
+    ],
+    "queueAria": "Job queue",
+    "jobsAria": "Jobs",
+    "tReq": "Test requests",
+    "tPlant": "At your plant",
+    "thReq": [
+      "Batch",
+      "Waste",
+      "Amount",
+      "From",
+      "Asked",
+      "Actions"
+    ],
+    "thPlant": [
+      "Batch",
+      "Waste",
+      "Amount",
+      "Status",
+      "Actions"
+    ],
+    "decline": "Decline",
+    "accept": "Accept",
+    "issue": "Issue certificate",
+    "track": "Track batch",
+    "emptyReqB": "No test requests right now",
+    "emptyReqT": "New ones appear here when oil companies near you list waste.",
+    "findNear": "Find waste near you",
+    "emptyPlantB": "Nothing at your plant yet",
+    "emptyPlantT": "Accept a test request and the batch shows up here.",
+    "accepted": "{id} accepted. Trucks are booked; it's now under “At your plant”.",
+    "declined": "{id} declined. Another lab will be asked.",
+    "sheetH": "Issue certificate",
+    "closeX": "Close without issuing",
+    "batchSub": "Batch {id} · {w}",
+    "ob": "Oil before (%)",
+    "obMsg": "Enter the oil content before treatment.",
+    "obPh": "e.g. 12",
+    "oa": "Oil after (%)",
+    "oaMsg": "Enter the oil content after treatment.",
+    "oaPh": "e.g. 0.8",
+    "hm": "Heavy metals",
+    "tm": "Treatment used",
+    "us": "Safe to use in",
+    "preview": "Preview",
+    "certificate": "Certificate",
+    "pOb": "Oil before",
+    "pOa": "Oil after",
+    "pHm": "Heavy metals",
+    "pTm": "Treatment",
+    "vdBad": "Not safe to reuse. Send to safe disposal.",
+    "vdOk": "Safe to use in {use}.",
+    "cancel": "Cancel",
+    "sign": "Sign and issue",
+    "issued": "Certificate issued for {id}. The oil company can see it now.",
+    "disposal": "{id} marked for safe disposal.",
+    "notAccredited": "Only labs with an approved ALGERAC accreditation can sign certificates. Add it from your account page.",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "daysAgo": "{n} days ago"
+  },
+  "market": {
+    "over": "Labs and recyclers",
+    "h1": [
+      "Find waste",
+      "near you."
+    ],
+    "lede": "Batches that oil companies listed within 100 km of your plant. Request one and it shows up in your jobs.",
+    "listH": "Waste batches",
+    "searchLabel": "Search batches",
+    "searchPh": "Search by waste type, site or batch",
+    "kindAria": "Waste type",
+    "all": "All",
+    "cut": "Drill cuttings",
+    "mud": "Drilling mud",
+    "sl": "Oily sludge",
+    "certOnly": "Certified only",
+    "viewAria": "View",
+    "list": "List",
+    "map": "Map",
+    "count": "{n, plural, one {# batch} other {# batches}}, nearest first",
+    "away": "<b>{d} km</b> away",
+    "awayUnknown": "Distance unknown",
+    "oilLeft": "Oil left: <b>{v}</b>",
+    "bestFor": "Best for: <b>{v}</b>",
+    "wasteCode": "Waste code: <b>{v}</b>",
+    "report": "Lab report: <b>{v}</b>",
+    "ready": "Ready",
+    "pending": "Pending",
+    "hazard": "Hazard class: <b>{v}</b>",
+    "checked": "Checked by lab",
+    "toCheck": "To be checked",
+    "request": "Request batch",
+    "cancelReq": "Cancel request",
+    "details": "View details",
+    "requested": "{id} requested. It's now in your jobs.",
+    "cancelled": "Request for {id} cancelled.",
+    "emptyB": "No batches match",
+    "emptyT": "Try another word, or turn off “Certified only”.",
+    "mapAria": "Map with your plant in the middle and each batch as a pin",
+    "legCert": "Certified",
+    "legWait": "Waiting for lab",
+    "legPlant": "Your plant",
+    "legRings": "Rings at 25, 50 and 100 km",
+    "approx": "Batch positions are rounded to about 5 km to protect well locations.",
+    "noPlant": "Add your plant’s position on your account page to see distances and the map.",
+    "yourPlant": "Your plant"
+  },
+  "products": {
+    "over": "Labs and recyclers · {name}",
+    "h1": "Your products.",
+    "lede": "What you make from certified batches. Products appear in the shop for builders.",
+    "add": "Add a product",
+    "emptyB": "No products yet",
+    "emptyT": "Add what you make from certified batches so builders can find it.",
+    "sheetH": "Add a product",
+    "sheetP": "It appears in the shop right away.",
+    "closeX": "Close without adding",
+    "category": "Category",
+    "nameEn": "Name (English)",
+    "nameFr": "Name (French)",
+    "specEn": "Short description (English)",
+    "specFr": "Short description (French)",
+    "unit": "Sold per",
+    "unitPh": "e.g. 1,000 bricks",
+    "price": "Price in DZD",
+    "priceHelp": "Leave empty to show “Price on request”.",
+    "tpu": "Oil waste reused per unit (t)",
+    "tpuPh": "e.g. 2.1",
+    "texture": "Picture",
+    "batch": "Made from batch",
+    "batchNone": "No certified batch",
+    "required": "Fill in this field.",
+    "save": "Add product",
+    "cancel": "Cancel",
+    "added": "{name} added to the shop.",
+    "th": [
+      "Product",
+      "Category",
+      "Sold per",
+      "Price",
+      "Source batch"
+    ],
+    "texture_opts": {
+      "brick": "Brick",
+      "hollow": "Hollow brick",
+      "block": "Block",
+      "kerb": "Kerb",
+      "pave": "Paving",
+      "road": "Road base"
+    }
+  },
+  "shop": {
+    "over": "For builders",
+    "h1": [
+      "Build with",
+      "what was waste."
+    ],
+    "lede": "Bricks, blocks, paving and road base made from lab-certified oil waste. Add what you need and the makers send you prices.",
+    "guideAria": "How buying works",
+    "guide": [
+      [
+        "Add products",
+        "No payment yet."
+      ],
+      [
+        "Request a quote",
+        "Tell us where to deliver."
+      ],
+      [
+        "Get prices",
+        "From each maker, by email."
+      ]
+    ],
+    "productsH": "Products",
+    "searchLabel": "Search products",
+    "searchPh": "Search bricks, blocks, paving…",
+    "catAria": "Category",
+    "all": "All",
+    "certified": "Certified",
+    "by": "by {maker}",
+    "per": "per {unit}",
+    "onRequest": "Price on request",
+    "dzd": "{p} DZD",
+    "origin": "See where it came from",
+    "add": "Add to quote",
+    "addMore": "Add another ({n} in quote)",
+    "added": "{name} added to your quote.",
+    "emptyB": "No products match",
+    "emptyT": "Try another word or pick “All”.",
+    "noneB": "No products yet",
+    "noneT": "Certified labs and recyclers add their products here.",
+    "quoteH": "Your quote",
+    "cartEmptyB": "Your quote is empty",
+    "cartEmptyT": "Add products from the list to get prices.",
+    "removeOne": "Remove one {name}",
+    "addOne": "Add one {name}",
+    "reuse": "Oil waste this order reuses",
+    "dl": "Delivery site",
+    "dlMsg": "Enter a city or site address for delivery.",
+    "dlPh": "City or site address",
+    "em": "Email for the prices",
+    "emMsg": "Enter an email like name@company.com.",
+    "emPh": "name@company.com",
+    "emBad": "Enter an email like name@company.com.",
+    "request": "Request quote",
+    "note": "Reuse figures are estimates from each maker.",
+    "viewQuote": "View your quote ({n})",
+    "signIn": "Sign in with a company account to request a quote.",
+    "needOne": "Add at least one product to your quote first.",
+    "sent": "Quote requested. Each maker will email you a price.",
+    "builderOnly": "Only builder accounts can request quotes.",
+    "backShop": "Shop",
+    "madeFrom": "Made from batch",
+    "passport": "Brick passport",
+    "noPassport": "No passport yet"
+  },
+  "impact": {
+    "over": "Whole platform",
+    "h1": [
+      "The numbers",
+      "add up."
+    ],
+    "lede": "Every batch is weighed and tracked, so the impact is counted, not guessed.",
+    "periodAria": "Period",
+    "p12": "Last 12 months",
+    "p6": "Last 6 months",
+    "copy": "Copy summary",
+    "method": "CO₂ method to be cited",
+    "kpisAria": "Key numbers",
+    "k1": "Oil waste recycled",
+    "k2": "Batches lab-certified",
+    "k3": "Bricks and blocks made",
+    "k4": "CO₂ avoided (estimate)",
+    "monthH": "Tons recycled per month",
+    "monthHint": "This month in orange",
+    "barsAria": "Bar chart: tons recycled per month, from {a} tons in {la} to {b} tons in {lb}",
+    "inH": "What came in",
+    "dotsH": "One dot = 10 tons. None in a pit.",
+    "types": {
+      "cuttings_obm": "Drill cuttings, oil-based",
+      "cuttings_wbm": "Drill cuttings, water-based",
+      "sludge": "Oily sludge",
+      "mud": "Drilling mud"
+    },
+    "legend": [
+      "Cuttings, oil-based",
+      "Cuttings, water-based",
+      "Sludge",
+      "Mud"
+    ],
+    "dotsAria": "Dots, one per 10 tons of recycled waste, coloured by waste type",
+    "becameH": "What it became.",
+    "shop": "Shop the products",
+    "became": {
+      "bricks": "Bricks",
+      "blocks": "Concrete blocks",
+      "road_base": "Road base",
+      "paving": "Paving"
+    },
+    "summary": "C.L.A.Y. impact, last {n} months: {t} t of oil waste recycled into building materials, {c} batches lab-certified.",
+    "copied": "Summary copied. Paste it in an email or report.",
+    "months": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ]
+  },
+  "passport": {
+    "over": "Brick passport",
+    "h1": "Passport",
+    "lede": "Public record for building materials made from this batch of oil waste. It shows only what is safe to share.",
+    "notFoundH": "Passport not found.",
+    "notFoundT": "Check the code on the label or QR code.",
+    "waste": "Waste type",
+    "verdict": "Lab verdict",
+    "lab": "Tested by",
+    "cert": "Lab certificate",
+    "maker": "Made by",
+    "recycled": "Recycled content",
+    "product": "Product",
+    "route": "From well to wall",
+    "unknown": "—",
+    "treated": "Treatment"
+  },
+  "signup": {
+    "title": "Create a company account.",
+    "metaTitle": "Create a company account — C.L.A.Y.",
+    "intro": "Oil companies list waste and follow it until it becomes bricks. Labs and recyclers test waste, sign certificates and sell products. Builders buy certified materials.",
+    "steps": [
+      "Your role",
+      "Company",
+      "Documents",
+      "Done"
+    ],
+    "stepsAria": "Steps",
+    "roleQ": "What does your company do on C.L.A.Y.?",
+    "roles": {
+      "oil_company": [
+        "Oil company",
+        "You produce drill cuttings, drilling mud or oily sludge."
+      ],
+      "lab": [
+        "Lab or recycler",
+        "You test waste and turn it into building materials."
+      ],
+      "builder": [
+        "Builder",
+        "You buy bricks, blocks and road base."
+      ]
+    },
+    "roleErr": "Choose what your company does.",
+    "later": "Optional. You can add this later from your account.",
+    "org": "Legal company name",
+    "orgMsg": "Enter your company name.",
+    "orgPh": "e.g. Sonatrach Hassi Messaoud",
+    "orgHelp": "As written on your commercial register.",
+    "rc": "Commercial register (RC) number",
+    "rcPh": "e.g. 16/00-1234567B12",
+    "rcErr": "This RC number looks too short. Copy it from your RC extract.",
+    "nif": "Tax number (NIF)",
+    "nifPh": "e.g. 000016123456789",
+    "nifErr": "A NIF has 15 digits, or 20 for a branch. Check for missing digits.",
+    "nifHelp": "15 digits, or 20 for a branch.",
+    "nis": "Statistical number (NIS)",
+    "nisPh": "e.g. 000016010123456",
+    "nisErr": "A NIS has 15 digits. Check for missing digits.",
+    "algerac": "ALGERAC accreditation number",
+    "algeracPh": "e.g. ALG-LAB-0123",
+    "algeracHelp": "For testing labs (ISO/IEC 17025).",
+    "em": "Work email",
+    "emMsg": "Enter your work email.",
+    "emPh": "e.g. name@company.dz",
+    "emBad": "Enter an email like name@company.dz.",
+    "ph": "Company phone",
+    "phPh": "e.g. +213 29 12 34 56",
+    "pw": "Password",
+    "pwMsg": "Choose a password of at least 8 characters.",
+    "pwHelp": "At least 8 characters, with letters and numbers.",
+    "pwWeak": "Use at least 8 characters with letters and numbers.",
+    "docsL": "Upload proof that your company is real. Our team reads every document.",
+    "docs": {
+      "rc_extract": [
+        "Commercial register extract (RC)",
+        "PDF or photo, less than 3 months old."
+      ],
+      "tax_card": [
+        "Tax card (NIF)",
+        "The card showing your NIF."
+      ],
+      "authorization_letter": [
+        "Authorization letter",
+        "On company letterhead, signed by a site or HSE manager, naming you."
+      ],
+      "algerac_accreditation": [
+        "ALGERAC accreditation certificate",
+        "ISO/IEC 17025 scope covering oil content or soil testing. Recyclers without a lab can skip this and work with an accredited lab."
+      ],
+      "environmental_permit": [
+        "Environmental operating permit",
+        "[To confirm with the authorities: the permit needed to treat this waste.]"
+      ]
+    },
+    "fileHelp": "PDF, JPG or PNG, up to 5 MB.",
+    "fileBad": "Use a PDF, JPG or PNG file up to 5 MB.",
+    "back": "Go back",
+    "next": [
+      "Continue to company details",
+      "Continue to documents",
+      "Create account"
+    ],
+    "skipDocs": "Skip documents for now",
+    "whyH": "Why we check",
+    "whyP": "Anyone can claim to be an oil company. What you can do depends on what we have confirmed.",
+    "levels": [
+      [
+        "Builders",
+        "Email code + RC and NIF. Then you can request quotes."
+      ],
+      [
+        "Oil companies",
+        "Email code + RC and NIF + a letter signed by a site or HSE manager + we call the company’s public switchboard. Then you can list waste."
+      ],
+      [
+        "Labs and recyclers",
+        "All of the above + an ALGERAC accreditation (ISO/IEC 17025) for testing labs. Then you can sign certificates."
+      ]
+    ],
+    "doneOver": "Account created",
+    "doneH": "Thanks. Your account is ready.",
+    "tl": {
+      "created": "Account created",
+      "docs": "Documents received",
+      "docsLater": "Documents: add them from your account",
+      "check": "Document check by our team",
+      "checkT": "Usually 1–2 working days. We compare your RC and NIF with official records.",
+      "call": "Call to your company switchboard",
+      "callT": "We call the number listed publicly for the company, not the one you typed, to confirm you work there.",
+      "verified": "Account verified",
+      "verifiedT": "Your badge turns to “Verified” and every action unlocks."
+    },
+    "look": "Look around while you wait",
+    "errExists": "An account already uses this email. Sign in instead, or use another email.",
+    "errNif": "Another company already uses this NIF. Check it, or leave it empty for now.",
+    "errConfirm": "Check your email: click the link we sent to finish creating your account.",
+    "errRate": "Too many attempts. Wait a minute, then try again.",
+    "errGeneric": "We could not create the account. Check the fields and try again.",
+    "uploadFail": "Some documents could not be uploaded. Add them from your account page.",
+    "signedIn": "You already have an account.",
+    "emFree": "Use your company email, not a personal one (Gmail, Yahoo…).",
+    "authT": "I confirm I am allowed to act for this company, and that the documents are genuine.",
+    "authErr": "Tick the box to confirm you can act for this company.",
+    "optional": "(optional)"
+  },
+  "forgot": {
+    "title": "Reset your password.",
+    "lede": "Enter the email of your company account. If it exists, we send a link to choose a new password.",
+    "submit": "Send reset link",
+    "sent": "If an account uses this email, a reset link is on its way. Check your inbox.",
+    "newTitle": "Choose a new password.",
+    "newPw": "New password",
+    "save": "Save new password",
+    "saved": "Password changed. You are signed in.",
+    "expired": "This reset link has expired. Ask for a new one.",
+    "link": "Forgot your password?"
+  },
+  "adminP": {
+    "over": "C.L.A.Y. team",
+    "h1": "Company checks.",
+    "lede": "Approve a company only after reading its documents and calling its public switchboard.",
+    "fPending": "Not verified",
+    "fVerified": "Verified",
+    "fRejected": "Rejected",
+    "fAll": "All",
+    "filterAria": "Show companies by status",
+    "th": [
+      "Company",
+      "Type",
+      "Signed up",
+      "Documents",
+      "Status",
+      "Action"
+    ],
+    "open": "Review",
+    "emptyB": "No companies here",
+    "emptyT": "New sign-ups appear in “Not verified”.",
+    "back": "Company checks",
+    "company": "Company",
+    "rc": "RC",
+    "nif": "NIF",
+    "nis": "NIS",
+    "algerac": "ALGERAC no.",
+    "phone": "Phone",
+    "domain": "Email domain",
+    "users": "Users",
+    "docs": "Documents",
+    "noDocs": "No documents uploaded yet.",
+    "openDoc": "Open",
+    "approveDoc": "Approve",
+    "rejectDoc": "Reject",
+    "called": "Called the company's public switchboard",
+    "approve": "Approve company",
+    "reject": "Reject with reason",
+    "reason": "Reason",
+    "reasonMsg": "Tell the company why, so it can fix it.",
+    "reasonPh": "e.g. The RC extract is older than 3 months.",
+    "approved": "{name} is verified. We emailed them.",
+    "rejected": "{name} was rejected.",
+    "saved": "Saved.",
+    "docStatus": {
+      "pending": "To check",
+      "approved": "Approved",
+      "rejected": "Rejected"
+    }
+  },
+  "account2": {
+    "docsH": "Your documents",
+    "docsP": "Add your verification documents. Our team checks them and then verifies your account.",
+    "upload": "Upload",
+    "uploaded": "Document uploaded. Our team will check it.",
+    "none": "Not uploaded",
+    "sitesH": "Your sites",
+    "sitesP": "Position of your fields, wells or plant. Only you and the C.L.A.Y. team see exact coordinates; labs see a rounded position.",
+    "siteName": "Site name",
+    "lat": "Latitude",
+    "lng": "Longitude",
+    "latPh": "e.g. 31.68",
+    "lngPh": "e.g. 6.07",
+    "addSite": "Save site",
+    "siteSaved": "Site saved.",
+    "siteErr": "Enter a name, and latitude/longitude as numbers (or leave both empty).",
+    "detailsH": "Company details",
+    "detailsP": "Optional details that speed up verification.",
+    "saveDetails": "Save details",
+    "detailsSaved": "Details saved.",
+    "pwH": "Change password",
+    "pwSave": "Save new password",
+    "pwSaved": "Password changed.",
+    "notVerified": "Not verified",
+    "admin": "Open company checks"
+  }
+}

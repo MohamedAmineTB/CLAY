@@ -1,0 +1,1011 @@
+{
+  "meta": {
+    "homeTitle": "C.L.A.Y. — Du champ pétrolier à la brique",
+    "homeDescription": "C.L.A.Y. relie les compagnies pétrolières, les laboratoires certifiés et les constructeurs pour transformer les déblais de forage et les boues huileuses en briques.",
+    "loginTitle": "Connexion — C.L.A.Y.",
+    "signupTitle": "Créer un compte entreprise — C.L.A.Y."
+  },
+  "common": {
+    "logoAria": "Accueil C.L.A.Y.",
+    "tagline": "Du champ pétrolier à la brique",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "mainNav": "Menu principal",
+    "footerNav": "Pied de page",
+    "nav": {
+      "home": "Accueil",
+      "company": "Pétroliers",
+      "lab": "Labos",
+      "shop": "Boutique",
+      "impact": "Impact"
+    },
+    "signIn": "Se connecter",
+    "signOut": "Se déconnecter",
+    "signedInAs": "Connecté en tant que",
+    "verified": "✓ Vérifié",
+    "pending": "Non vérifié",
+    "switchLang": "Switch to English",
+    "otherLangShort": "EN",
+    "footer": "C.L.A.Y. · Du champ pétrolier à la brique · Démo de hackathon, données d’exemple",
+    "notFoundTitle": "Page introuvable.",
+    "notFoundText": "Cette page n’existe pas ou a été déplacée. Vérifiez l’adresse, ou revenez à l’accueil.",
+    "notFoundHome": "Aller à l’accueil",
+    "forgot": "Mot de passe oublié ?"
+  },
+  "home": {
+    "nav": {
+      "how": "Comment ça marche",
+      "about": "Pourquoi c’est important",
+      "start": "Commencer",
+      "signIn": "Se connecter",
+      "otherLang": "English"
+    },
+    "over": "Du champ pétrolier à la brique",
+    "hl": [
+      "Des déchets",
+      "pétroliers",
+      "aux murs"
+    ],
+    "lede": "C.L.A.Y. relie compagnies pétrolières, laboratoires certifiés et constructeurs : les déblais de forage et les boues huileuses deviennent des briques au lieu de finir enterrés dans des bourbiers.",
+    "getStarted": "Commencer",
+    "seeHow": "Voir comment ça marche",
+    "rolesQ": {
+      "im": "Je suis",
+      "company": "une compagnie pétrolière",
+      "lab": "un labo ou recycleur",
+      "builder": "un constructeur"
+    },
+    "scrollHint": "Faites défiler pour voir comment ça marche",
+    "swipeHint": "Glissez vers le haut pour voir comment ça marche",
+    "pause": "Mettre en pause",
+    "play": "Relancer l’animation",
+    "pins": [
+      "Déblais de forage",
+      "Test labo",
+      "Briques"
+    ],
+    "statsAria": "Pourquoi c’est important",
+    "iso": {
+      "aria": "Vue isométrique d’un champ pétrolier : un bourbier, une pompe, des réservoirs, un laboratoire, une unité de traitement et des palettes de briques, avec des camions et un parcours marqué C, L, A, Y",
+      "c": "Bourbier",
+      "l": "Test labo",
+      "a": "Traitement",
+      "y": "Briques"
+    },
+    "big": [
+      "On prend",
+      "les déchets.",
+      "Vous avez",
+      "les murs."
+    ],
+    "intro": [
+      "Chaque puits laisse derrière lui des tonnes de déblais de forage, de boues de forage et de boues huileuses. La plupart sont traités puis enterrés.",
+      "C.L.A.Y. les envoie plutôt à des laboratoires certifiés qui les testent et les traitent. Les recycleurs en font des briques, des parpaings et des graves routières, et les constructeurs achètent le résultat. Chaque lot est suivi du puits jusqu’au mur."
+    ],
+    "nums": [
+      "De boues huileuses produites chaque année par l’industrie (estimation)",
+      "Du sable remplacé par des déblais traités dans des blocs testés",
+      "D’huile restante dans les déblais après désorption thermique",
+      "Partenaires sur une seule plateforme : pétroliers, labos et constructeurs",
+      "Suivi des lots, du puits jusqu’au mur"
+    ],
+    "src": "Chiffres issus de travaux publiés : estimation mondiale des boues huileuses ; essais de blocs sable-ciment avec déblais traités (Mohammed & Cheeseman, 2011) ; analyse de cycle de vie des boues de forage en Algérie (2011).",
+    "howT": [
+      "Quatre lettres,",
+      "quatre étapes."
+    ],
+    "howL": "Chaque lot de déchets pétroliers sur C.L.A.Y. suit le même parcours. Personne ne saute l’étape du labo.",
+    "steps": [
+      {
+        "h": "Collecter",
+        "p": "Les compagnies pétrolières déclarent leurs déblais, boues de forage ou boues huileuses, avec la quantité et le site."
+      },
+      {
+        "h": "Labo (tester)",
+        "p": "Un laboratoire certifié mesure l’huile et les métaux lourds restants avant tout transport."
+      },
+      {
+        "h": "Approuver",
+        "p": "Le labo signe un certificat qui indique ce que le lot peut devenir sans danger, ou qu’il ne peut pas être réutilisé."
+      },
+      {
+        "h": "Yield (produire)",
+        "p": "Les recycleurs en font des briques, des parpaings et des graves routières, que les constructeurs achètent dans la boutique."
+      }
+    ],
+    "processAria": "Le processus",
+    "giant": "Du puits à la brique",
+    "rig": {
+      "aria": "Un fût verse des déchets pétroliers dans une unité de traitement, qui les transforme en briques empilées sur une palette",
+      "treatment": "TRAITEMENT",
+      "unit": "UNITÉ 01",
+      "oilWaste": "DÉCHETS",
+      "labOk": "LABO OK"
+    },
+    "lead": [
+      "Tout pour",
+      "vos déchets.",
+      "Une plateforme."
+    ],
+    "ps": [
+      "Du puits au chantier, C.L.A.Y. gère la collecte, les analyses, le traitement et la vente.",
+      "Une seule plateforme : un seul partenaire pour les pétroliers, un approvisionnement régulier pour les recycleurs et des matériaux certifiés pour les constructeurs."
+    ],
+    "cards": [
+      {
+        "h": [
+          "Déblais",
+          "de forage"
+        ],
+        "p": "Fragments de roche issus du forage, nettoyés et calibrés en granulats pour parpaings et pavés."
+      },
+      {
+        "h": [
+          "Boues",
+          "huileuses"
+        ],
+        "p": "Fonds de bacs et boues de séparateurs, traités pour récupérer l’huile et stabiliser les solides."
+      },
+      {
+        "h": [
+          "Boues",
+          "de forage"
+        ],
+        "p": "Boues à base d’eau ou d’huile, séparées pour réutiliser le fluide et recycler les solides."
+      },
+      {
+        "h": [
+          "Certificats",
+          "de labo"
+        ],
+        "p": "Chaque lot est analysé (huile et métaux lourds) avant de quitter le champ."
+      },
+      {
+        "h": [
+          "Briques",
+          "et parpaings"
+        ],
+        "p": "Des matériaux certifiés vendus aux constructeurs, avec l’historique complet de chaque lot."
+      }
+    ],
+    "startT": "Commencez ici.",
+    "startL": {
+      "before": "Choisissez votre profil. Chaque parcours a une seule mission principale, pour ne jamais vous perdre. Nouvelle entreprise ? ",
+      "link": "Créez un compte",
+      "after": " ; nous vérifions chaque entreprise avant qu’elle puisse déclarer des déchets ou signer des certificats."
+    },
+    "roles": [
+      {
+        "h": "Je travaille pour une compagnie pétrolière",
+        "p": "Déclarez les déchets de vos puits et raffineries, puis suivez chaque camion jusqu’aux briques.",
+        "cta": "Déclarer vos déchets"
+      },
+      {
+        "h": "Je dirige un labo ou une usine de recyclage",
+        "p": "Trouvez des déchets près de votre usine, analysez-les, signez les certificats et vendez votre production.",
+        "cta": "Trouver des déchets"
+      },
+      {
+        "h": "Je suis constructeur",
+        "p": "Achetez des briques, parpaings et graves certifiés, et voyez d’où vient chaque lot.",
+        "cta": "Acheter des matériaux"
+      }
+    ],
+    "footer": "C.L.A.Y. · Du champ pétrolier à la brique · Projet de hackathon",
+    "footNav": {
+      "company": "Pétroliers",
+      "lab": "Labos",
+      "shop": "Boutique",
+      "impact": "Impact",
+      "otherLang": "English"
+    }
+  },
+  "auth": {
+    "title": "Connexion.",
+    "lede": "Utilisez l’e-mail de votre compte entreprise.",
+    "email": "E-mail professionnel",
+    "pw": "Mot de passe",
+    "submit": "Se connecter",
+    "create": "Créer un compte entreprise",
+    "forgot": "Mot de passe oublié ?",
+    "emailMsg": "Entrez votre e-mail professionnel.",
+    "pwMsg": "Entrez votre mot de passe.",
+    "errInvalid": "Cet e-mail et ce mot de passe ne correspondent à aucun compte. Vérifiez-les, ou <link>créez un compte entreprise</link>.",
+    "errRate": "Trop de tentatives de connexion. Attendez une minute, puis réessayez.",
+    "errMissing": "Entrez votre e-mail professionnel et votre mot de passe."
+  },
+  "account": {
+    "over": "Votre compte",
+    "title": "Compte",
+    "company": "Entreprise",
+    "role": "Rôle",
+    "status": {
+      "verified": "✓ Vérifié",
+      "pending": "Non vérifié",
+      "rejected": "Non approuvé",
+      "suspended": "Suspendu"
+    },
+    "email": "Connecté en tant que",
+    "roles": {
+      "oil_company": "Compagnie pétrolière",
+      "lab": "Labo ou recycleur",
+      "builder": "Constructeur"
+    },
+    "goArea": "Aller à votre espace",
+    "signOut": "Se déconnecter"
+  },
+  "labels": {
+    "status": {
+      "waiting_lab": "En attente du labo",
+      "certified": "Certifié",
+      "recycler_found": "Recycleur trouvé",
+      "on_the_road": "En route",
+      "at_plant": "À l’usine",
+      "recycled": "Recyclé",
+      "disposal": "Élimination sécurisée"
+    },
+    "waste": {
+      "cuttings_obm": "Déblais, boue à base d’huile",
+      "cuttings_wbm": "Déblais, boue à base d’eau",
+      "drilling_mud": "Boue de forage",
+      "sludge_tank_bottoms": "Boue huileuse, fond de bac",
+      "sludge_separator": "Boue huileuse, séparateur"
+    },
+    "metals": {
+      "within": "Conformes",
+      "above": "Au-dessus des limites"
+    },
+    "treatment": {
+      "thermal_desorption": "Désorption thermique",
+      "solidification": "Solidification et stabilisation",
+      "bioremediation": "Bioremédiation"
+    },
+    "use": {
+      "bricks": "Briques non cuites",
+      "blocks": "Parpaings",
+      "paving": "Pavés",
+      "road_base": "Grave routière",
+      "none": "Rien : élimination sécurisée"
+    },
+    "useShort": {
+      "bricks": "Briques",
+      "blocks": "Parpaings",
+      "paving": "Pavés",
+      "road_base": "Grave routière",
+      "none": "Non réutilisable"
+    },
+    "category": {
+      "brick": "Briques",
+      "block": "Parpaings",
+      "pave": "Pavés",
+      "road": "Grave routière"
+    },
+    "notTested": "Non testé",
+    "sample": "Données d’exemple"
+  },
+  "gate": {
+    "signinTitle": "Connectez-vous pour continuer.",
+    "signinText": "Cet espace est réservé aux {area} vérifiés.",
+    "wrongTitle": "Pas votre espace.",
+    "wrongText": "Cet espace est réservé aux {area}. Vous êtes connecté en tant que : {role}.",
+    "goArea": "Aller à votre espace",
+    "signIn": "Se connecter",
+    "create": "Créer un compte entreprise",
+    "why": "Pourquoi ? N’importe qui peut écrire « je suis une compagnie pétrolière ». Nous vérifions chaque compte au registre du commerce avant qu’il puisse déclarer des déchets ou signer des certificats.",
+    "area": {
+      "company": "compagnies pétrolières",
+      "lab": "labos et recycleurs",
+      "any": "pétroliers et labos",
+      "admin": "membres de l’équipe C.L.A.Y."
+    },
+    "role": {
+      "oil_company": "compagnie pétrolière",
+      "lab": "labo ou recycleur",
+      "builder": "constructeur"
+    },
+    "pendingB": "Votre compte n’est pas encore vérifié.",
+    "pendingT": "Vous pouvez explorer, mais déclarer des déchets, accepter des missions, signer des certificats et demander des devis seront possibles après validation de vos documents. Ajoutez-les depuis votre compte.",
+    "pendingLink": "Aller à votre compte",
+    "needVerified": "Disponible quand votre compte sera vérifié.",
+    "error": "Une erreur est survenue. Réessayez dans un instant."
+  },
+  "company": {
+    "over": "Pétroliers · {name}",
+    "h1": "Vos déchets.",
+    "lede": "Tous vos lots déclarés, et où ils en sont. Déclarez de nouveaux déchets en une minute : un labo certifié est sollicité pour les analyser.",
+    "listNew": "Déclarer des déchets",
+    "guideAria": "Comment ça marche pour les pétroliers",
+    "guide": [
+      [
+        "Déclarez vos déchets",
+        "Type, quantité et site."
+      ],
+      [
+        "Un labo les analyse",
+        "Vous recevez un certificat."
+      ],
+      [
+        "Suivez les camions",
+        "Jusqu’aux briques."
+      ]
+    ],
+    "batches": "Vos lots",
+    "searchLabel": "Rechercher des lots",
+    "searchPh": "Rechercher par lot, type de déchet ou site",
+    "filterAria": "Filtrer les lots par statut",
+    "fAll": "Tous",
+    "fWait": "En attente du labo",
+    "fMoving": "En cours",
+    "fDone": "Recyclés",
+    "th": [
+      "Lot",
+      "Déchet",
+      "Quantité",
+      "Site",
+      "Statut",
+      "Action"
+    ],
+    "view": "Voir le lot",
+    "emptyB": "Aucun lot ne correspond",
+    "emptyT": "Essayez un autre mot ou affichez tous les lots.",
+    "showAll": "Afficher tous les lots",
+    "noneB": "Aucun lot pour l’instant",
+    "noneT": "Déclarez votre premier lot : un labo certifié proche de votre site est sollicité pour l’analyse.",
+    "summary": "<b>{n}</b> lots · <b>{m}</b> en cours · <b>{t} t</b> recyclées",
+    "sheetH": "Déclarer des déchets",
+    "sheetP": "Un labo certifié proche de votre site est sollicité pour l’analyse.",
+    "closeX": "Fermer sans déclarer",
+    "wt": "Type de déchet",
+    "wtMsg": "Choisissez le type de déchet.",
+    "wtChoose": "Choisir un type",
+    "qt": "Quantité en tonnes",
+    "qtMsg": "Entrez la quantité en tonnes, par exemple 120.",
+    "qtPh": "ex. 120",
+    "qtHelp": "Une estimation suffit. Le pont-bascule donne le poids exact.",
+    "st": "Site",
+    "stMsg": "Entrez le champ et le puits, ou la raffinerie.",
+    "stPh": "ex. Champ A, puits 14",
+    "dt": "Disponible à partir du",
+    "nt": "Notes pour le labo",
+    "ntPh": "Stockage, accès camions, analyses précédentes…",
+    "optional": "(facultatif)",
+    "cancel": "Annuler",
+    "submit": "Déclarer",
+    "toast": "{id} déclaré. Un labo a été sollicité pour l’analyse.",
+    "numMsg": "Entrez un nombre supérieur à 0, par exemple 120.",
+    "maxMsg": "Entrez un nombre jusqu’à {max}."
+  },
+  "batch": {
+    "crumb": "Vos déchets",
+    "crumbLab": "Vos missions",
+    "h1": "Lot",
+    "viewCert": "Voir le certificat",
+    "copy": "Copier le numéro du lot",
+    "copied": "Numéro de lot {id} copié.",
+    "copyFail": "Numéro de lot : {id}",
+    "ledeFrom": "Provenant de {site}.",
+    "ledeLab": "Analysé par {lab}.",
+    "ledeWaiting": "En attente qu’un labo l’accepte.",
+    "whereNow": "Où en est le lot",
+    "stepOf": "Étape {n} sur 6",
+    "steps": {
+      "listed": "Déclaré",
+      "lab_tested": "Analysé",
+      "recycler_found": "Recycleur trouvé",
+      "on_the_road": "En route",
+      "at_plant": "À l’usine",
+      "recycled": "Recyclé"
+    },
+    "stepText": {
+      "listed": "{q} t à {site}",
+      "lab_tested": "Certifié pour : {use}",
+      "recycler_found": "{lab}",
+      "on_the_road": "{n} camions",
+      "at_plant": "Pesé et traité",
+      "recycled": "Briques en boutique"
+    },
+    "today": "Aujourd’hui",
+    "expected": "Pas encore",
+    "next": {
+      "certified": "Marquer en route",
+      "on_the_road": "Marquer à l’usine",
+      "at_plant": "Marquer recyclé"
+    },
+    "trucks": "Camions",
+    "trucksPh": "ex. 5",
+    "advanced": "{id} mis à jour.",
+    "certH": "Certificat du labo",
+    "certSigned": "Signé par le labo",
+    "certNone": "Pas encore de certificat. Le labo le signe après l’analyse du lot.",
+    "certificate": "Certificat",
+    "testedBy": "Analysé le {date} par {lab}",
+    "oilBefore": "Huile avant traitement",
+    "oilAfter": "Huile après traitement",
+    "metals": "Métaux lourds",
+    "treatment": "Traitement",
+    "limit": "Limite [limite légale] % · <strong>vérification en attente</strong>",
+    "limitAria": "Limite légale pas encore confirmée",
+    "standard": "Chaque métal comparé à [norme]",
+    "safe": "Utilisable sans danger : {use}",
+    "unsafe": "Réutilisation dangereuse. Envoyé en élimination sécurisée.",
+    "signedBy": "Signé par {name}.",
+    "seal": "C.L.A.Y.<br>CERTIFIÉ",
+    "pdf": "Télécharger le certificat (PDF)",
+    "details": "Détails",
+    "amount": "Quantité",
+    "truckLoads": "Camions",
+    "distance": "Distance",
+    "recycler": "Recycleur",
+    "becomes": "Devient",
+    "price": "Prix",
+    "priceVal": "[VOTRE PRIX]",
+    "passH": "Passeport brique",
+    "passHint": "Suit les briques issues de ce lot, inspiré du passeport numérique des produits de l’UE",
+    "passFor": "Passeport des briques fabriquées avec ce lot",
+    "passNone": "Le passeport est créé quand le labo certifie le lot pour réutilisation.",
+    "recycled": "Contenu recyclé",
+    "source": "Lot d’origine",
+    "labCert": "Certificat labo",
+    "madeBy": "Fabriqué par",
+    "status": "Statut",
+    "passStatus": {
+      "waiting_production": "En attente de production",
+      "produced": "Produit",
+      "active": "Actif"
+    },
+    "who": "Qui voit quoi",
+    "acc": [
+      [
+        "Toute personne avec le QR code",
+        "Type de déchet, verdict du labo, contenu recyclé, le parcours du puits au mur"
+      ],
+      [
+        "Partenaires vérifiés uniquement",
+        "Emplacement exact du puits, rapport complet du labo, prix et quantités"
+      ],
+      [
+        "Peut modifier",
+        "Seulement le labo (résultats) et le recycleur (production). Chaque modification est enregistrée."
+      ]
+    ],
+    "qrAria": "QR code qui ouvre le passeport brique public",
+    "outH": "Hors du bourbier.",
+    "seeImpact": "Voir tout l’impact",
+    "kept": "Évitées en décharge et en bourbier",
+    "willBe": "Briques qu’il deviendra",
+    "co2": "CO₂ évité (estimation)",
+    "notFound": "Ce lot n’existe pas, ou vous n’avez pas le droit de le voir."
+  },
+  "lab": {
+    "tabsAria": "Pages labo",
+    "tabJobs": "Vos missions",
+    "tabFind": "Trouver des déchets",
+    "tabProducts": "Vos produits",
+    "over": "Labos et recycleurs · {name}",
+    "h1": "Vos missions.",
+    "lede": "Les pétroliers vous demandent d’analyser leurs déchets. Acceptez une demande, puis signez le certificat quand le lot arrive à votre usine.",
+    "findMore": "Trouver plus de déchets",
+    "guideAria": "Comment ça marche pour les labos",
+    "guide": [
+      [
+        "Acceptez une demande",
+        "Les camions sont réservés pour vous."
+      ],
+      [
+        "Analysez le lot",
+        "Teneur en huile et métaux lourds."
+      ],
+      [
+        "Délivrez le certificat",
+        "Puis fabriquez et vendez."
+      ]
+    ],
+    "queueAria": "File des missions",
+    "jobsAria": "Missions",
+    "tReq": "Demandes d’analyse",
+    "tPlant": "À votre usine",
+    "thReq": [
+      "Lot",
+      "Déchet",
+      "Quantité",
+      "De",
+      "Demandé",
+      "Actions"
+    ],
+    "thPlant": [
+      "Lot",
+      "Déchet",
+      "Quantité",
+      "Statut",
+      "Actions"
+    ],
+    "decline": "Refuser",
+    "accept": "Accepter",
+    "issue": "Délivrer le certificat",
+    "track": "Suivre le lot",
+    "emptyReqB": "Aucune demande pour le moment",
+    "emptyReqT": "Les nouvelles apparaissent ici quand des pétroliers proches déclarent des déchets.",
+    "findNear": "Trouver des déchets",
+    "emptyPlantB": "Rien à votre usine pour l’instant",
+    "emptyPlantT": "Acceptez une demande et le lot apparaîtra ici.",
+    "accepted": "{id} accepté. Les camions sont réservés ; il est maintenant dans « À votre usine ».",
+    "declined": "{id} refusé. Un autre labo sera sollicité.",
+    "sheetH": "Délivrer le certificat",
+    "closeX": "Fermer sans délivrer",
+    "batchSub": "Lot {id} · {w}",
+    "ob": "Huile avant (%)",
+    "obMsg": "Entrez la teneur en huile avant traitement.",
+    "obPh": "ex. 12",
+    "oa": "Huile après (%)",
+    "oaMsg": "Entrez la teneur en huile après traitement.",
+    "oaPh": "ex. 0,8",
+    "hm": "Métaux lourds",
+    "tm": "Traitement utilisé",
+    "us": "Utilisable sans danger dans",
+    "preview": "Aperçu",
+    "certificate": "Certificat",
+    "pOb": "Huile avant",
+    "pOa": "Huile après",
+    "pHm": "Métaux lourds",
+    "pTm": "Traitement",
+    "vdBad": "Réutilisation dangereuse. Élimination sécurisée.",
+    "vdOk": "Utilisable sans danger dans : {use}.",
+    "cancel": "Annuler",
+    "sign": "Signer et délivrer",
+    "issued": "Certificat délivré pour {id}. Le pétrolier peut le voir maintenant.",
+    "disposal": "{id} marqué pour élimination sécurisée.",
+    "notAccredited": "Seuls les labos avec une accréditation ALGERAC approuvée peuvent signer des certificats. Ajoutez-la depuis votre compte.",
+    "today": "Aujourd’hui",
+    "yesterday": "Hier",
+    "daysAgo": "Il y a {n} jours"
+  },
+  "market": {
+    "over": "Labos et recycleurs",
+    "h1": [
+      "Des déchets",
+      "près de vous."
+    ],
+    "lede": "Les lots déclarés par les pétroliers à moins de 100 km de votre usine. Demandez-en un et il apparaît dans vos missions.",
+    "listH": "Lots de déchets",
+    "searchLabel": "Rechercher des lots",
+    "searchPh": "Rechercher par type, site ou lot",
+    "kindAria": "Type de déchet",
+    "all": "Tous",
+    "cut": "Déblais",
+    "mud": "Boues de forage",
+    "sl": "Boues huileuses",
+    "certOnly": "Certifiés seulement",
+    "viewAria": "Affichage",
+    "list": "Liste",
+    "map": "Carte",
+    "count": "{n, plural, one {# lot} other {# lots}}, du plus proche au plus loin",
+    "away": "À <b>{d} km</b>",
+    "awayUnknown": "Distance inconnue",
+    "oilLeft": "Huile restante : <b>{v}</b>",
+    "bestFor": "Idéal pour : <b>{v}</b>",
+    "wasteCode": "Code déchet : <b>{v}</b>",
+    "report": "Rapport labo : <b>{v}</b>",
+    "ready": "Prêt",
+    "pending": "En attente",
+    "hazard": "Classe de danger : <b>{v}</b>",
+    "checked": "Vérifiée par le labo",
+    "toCheck": "À vérifier",
+    "request": "Demander ce lot",
+    "cancelReq": "Annuler la demande",
+    "details": "Voir le détail",
+    "requested": "{id} demandé. Il est maintenant dans vos missions.",
+    "cancelled": "Demande pour {id} annulée.",
+    "emptyB": "Aucun lot ne correspond",
+    "emptyT": "Essayez un autre mot ou désactivez « Certifiés seulement ».",
+    "mapAria": "Carte avec votre usine au centre et chaque lot en repère",
+    "legCert": "Certifié",
+    "legWait": "En attente du labo",
+    "legPlant": "Votre usine",
+    "legRings": "Cercles à 25, 50 et 100 km",
+    "approx": "La position des lots est arrondie à environ 5 km pour protéger l’emplacement des puits.",
+    "noPlant": "Ajoutez la position de votre usine dans votre compte pour voir les distances et la carte.",
+    "yourPlant": "Votre usine"
+  },
+  "products": {
+    "over": "Labos et recycleurs · {name}",
+    "h1": "Vos produits.",
+    "lede": "Ce que vous fabriquez à partir de lots certifiés. Les produits apparaissent dans la boutique pour les constructeurs.",
+    "add": "Ajouter un produit",
+    "emptyB": "Aucun produit pour l’instant",
+    "emptyT": "Ajoutez ce que vous fabriquez à partir de lots certifiés pour que les constructeurs le trouvent.",
+    "sheetH": "Ajouter un produit",
+    "sheetP": "Il apparaît tout de suite dans la boutique.",
+    "closeX": "Fermer sans ajouter",
+    "category": "Catégorie",
+    "nameEn": "Nom (anglais)",
+    "nameFr": "Nom (français)",
+    "specEn": "Description courte (anglais)",
+    "specFr": "Description courte (français)",
+    "unit": "Vendu par",
+    "unitPh": "ex. 1 000 briques",
+    "price": "Prix en DZD",
+    "priceHelp": "Laissez vide pour afficher « Prix sur demande ».",
+    "tpu": "Déchets réutilisés par unité (t)",
+    "tpuPh": "ex. 2,1",
+    "texture": "Image",
+    "batch": "Fabriqué avec le lot",
+    "batchNone": "Aucun lot certifié",
+    "required": "Remplissez ce champ.",
+    "save": "Ajouter le produit",
+    "cancel": "Annuler",
+    "added": "{name} ajouté à la boutique.",
+    "th": [
+      "Produit",
+      "Catégorie",
+      "Vendu par",
+      "Prix",
+      "Lot d’origine"
+    ],
+    "texture_opts": {
+      "brick": "Brique",
+      "hollow": "Brique creuse",
+      "block": "Parpaing",
+      "kerb": "Bordure",
+      "pave": "Pavé",
+      "road": "Grave routière"
+    }
+  },
+  "shop": {
+    "over": "Pour les constructeurs",
+    "h1": [
+      "Construire avec",
+      "nos déchets."
+    ],
+    "lede": "Briques, parpaings, pavés et graves routières faits de déchets pétroliers certifiés. Ajoutez ce qu’il vous faut et les fabricants vous envoient leurs prix.",
+    "guideAria": "Comment acheter",
+    "guide": [
+      [
+        "Ajoutez des produits",
+        "Aucun paiement pour l’instant."
+      ],
+      [
+        "Demandez un devis",
+        "Indiquez le lieu de livraison."
+      ],
+      [
+        "Recevez les prix",
+        "De chaque fabricant, par e-mail."
+      ]
+    ],
+    "productsH": "Produits",
+    "searchLabel": "Rechercher des produits",
+    "searchPh": "Rechercher briques, parpaings, pavés…",
+    "catAria": "Catégorie",
+    "all": "Tous",
+    "certified": "Certifié",
+    "by": "par {maker}",
+    "per": "les {unit}",
+    "onRequest": "Prix sur demande",
+    "dzd": "{p} DZD",
+    "origin": "Voir son origine",
+    "add": "Ajouter au devis",
+    "addMore": "Ajouter encore ({n} au devis)",
+    "added": "{name} ajouté(es) au devis.",
+    "emptyB": "Aucun produit ne correspond",
+    "emptyT": "Essayez un autre mot ou choisissez « Tous ».",
+    "noneB": "Aucun produit pour l’instant",
+    "noneT": "Les labos et recycleurs certifiés ajoutent leurs produits ici.",
+    "quoteH": "Votre devis",
+    "cartEmptyB": "Votre devis est vide",
+    "cartEmptyT": "Ajoutez des produits de la liste pour recevoir des prix.",
+    "removeOne": "Retirer un lot de {name}",
+    "addOne": "Ajouter un lot de {name}",
+    "reuse": "Déchets pétroliers réutilisés par cette commande",
+    "dl": "Lieu de livraison",
+    "dlMsg": "Entrez une ville ou une adresse de chantier.",
+    "dlPh": "Ville ou adresse du chantier",
+    "em": "E-mail pour recevoir les prix",
+    "emMsg": "Entrez un e-mail comme nom@societe.com.",
+    "emPh": "nom@societe.com",
+    "emBad": "Entrez un e-mail comme nom@societe.com.",
+    "request": "Demander un devis",
+    "note": "Les chiffres de réutilisation sont des estimations de chaque fabricant.",
+    "viewQuote": "Voir votre devis ({n})",
+    "signIn": "Connectez-vous avec un compte entreprise pour demander un devis.",
+    "needOne": "Ajoutez d’abord au moins un produit au devis.",
+    "sent": "Devis demandé. Chaque fabricant vous enverra un prix par e-mail.",
+    "builderOnly": "Seuls les comptes constructeurs peuvent demander des devis.",
+    "backShop": "Boutique",
+    "madeFrom": "Fabriqué avec le lot",
+    "passport": "Passeport brique",
+    "noPassport": "Pas encore de passeport"
+  },
+  "impact": {
+    "over": "Toute la plateforme",
+    "h1": [
+      "Les chiffres",
+      "parlent."
+    ],
+    "lede": "Chaque lot est pesé et suivi : l’impact est mesuré, pas deviné.",
+    "periodAria": "Période",
+    "p12": "12 derniers mois",
+    "p6": "6 derniers mois",
+    "copy": "Copier le résumé",
+    "method": "méthode CO₂ à citer",
+    "kpisAria": "Chiffres clés",
+    "k1": "Déchets pétroliers recyclés",
+    "k2": "Lots certifiés par un labo",
+    "k3": "Briques et parpaings fabriqués",
+    "k4": "CO₂ évité (estimation)",
+    "monthH": "Tonnes recyclées par mois",
+    "monthHint": "Ce mois-ci en orange",
+    "barsAria": "Histogramme : tonnes recyclées par mois, de {a} t en {la} à {b} t en {lb}",
+    "inH": "Ce qui est entré",
+    "dotsH": "Un point = 10 tonnes. Aucune au bourbier.",
+    "types": {
+      "cuttings_obm": "Déblais, base huile",
+      "cuttings_wbm": "Déblais, base eau",
+      "sludge": "Boues huileuses",
+      "mud": "Boues de forage"
+    },
+    "legend": [
+      "Déblais, base huile",
+      "Déblais, base eau",
+      "Boues huileuses",
+      "Boues de forage"
+    ],
+    "dotsAria": "Points, un par 10 tonnes de déchets recyclés, colorés par type",
+    "becameH": "Ce qu’ils sont devenus.",
+    "shop": "Voir les produits",
+    "became": {
+      "bricks": "Briques",
+      "blocks": "Parpaings",
+      "road_base": "Grave routière",
+      "paving": "Pavés"
+    },
+    "summary": "Impact C.L.A.Y., {n} derniers mois : {t} t de déchets pétroliers recyclées en matériaux de construction, {c} lots certifiés par un labo.",
+    "copied": "Résumé copié. Collez-le dans un e-mail ou un rapport.",
+    "months": [
+      "Jan",
+      "Fév",
+      "Mar",
+      "Avr",
+      "Mai",
+      "Juin",
+      "Juil",
+      "Aoû",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Déc"
+    ]
+  },
+  "passport": {
+    "over": "Passeport brique",
+    "h1": "Passeport",
+    "lede": "Registre public des matériaux fabriqués avec ce lot de déchets pétroliers. Il ne montre que ce qui peut être partagé.",
+    "notFoundH": "Passeport introuvable.",
+    "notFoundT": "Vérifiez le code sur l’étiquette ou le QR code.",
+    "waste": "Type de déchet",
+    "verdict": "Verdict du labo",
+    "lab": "Analysé par",
+    "cert": "Certificat labo",
+    "maker": "Fabriqué par",
+    "recycled": "Contenu recyclé",
+    "product": "Produit",
+    "route": "Du puits au mur",
+    "unknown": "—",
+    "treated": "Traitement"
+  },
+  "signup": {
+    "title": "Créer un compte entreprise.",
+    "metaTitle": "Créer un compte entreprise — C.L.A.Y.",
+    "intro": "Les pétroliers déclarent leurs déchets et les suivent jusqu’aux briques. Les labos et recycleurs analysent, signent les certificats et vendent leurs produits. Les constructeurs achètent des matériaux certifiés.",
+    "steps": [
+      "Votre rôle",
+      "Entreprise",
+      "Documents",
+      "Terminé"
+    ],
+    "stepsAria": "Étapes",
+    "roleQ": "Que fait votre entreprise sur C.L.A.Y. ?",
+    "roles": {
+      "oil_company": [
+        "Compagnie pétrolière",
+        "Vous produisez des déblais, boues de forage ou boues huileuses."
+      ],
+      "lab": [
+        "Labo ou recycleur",
+        "Vous analysez les déchets et en faites des matériaux."
+      ],
+      "builder": [
+        "Constructeur",
+        "Vous achetez briques, parpaings et graves."
+      ]
+    },
+    "roleErr": "Choisissez l’activité de votre entreprise.",
+    "later": "Facultatif. Vous pourrez l’ajouter plus tard depuis votre compte.",
+    "org": "Raison sociale",
+    "orgMsg": "Entrez le nom de votre entreprise.",
+    "orgPh": "ex. Sonatrach Hassi Messaoud",
+    "orgHelp": "Tel qu’inscrit au registre du commerce.",
+    "rc": "Numéro du registre du commerce (RC)",
+    "rcPh": "ex. 16/00-1234567B12",
+    "rcErr": "Ce numéro RC semble trop court. Copiez-le depuis votre extrait de RC.",
+    "nif": "Numéro d’identification fiscale (NIF)",
+    "nifPh": "ex. 000016123456789",
+    "nifErr": "Un NIF compte 15 chiffres, ou 20 pour un établissement secondaire. Vérifiez les chiffres.",
+    "nifHelp": "15 chiffres, ou 20 pour un établissement secondaire.",
+    "nis": "Numéro d’identification statistique (NIS)",
+    "nisPh": "ex. 000016010123456",
+    "nisErr": "Un NIS compte 15 chiffres. Vérifiez les chiffres.",
+    "algerac": "Numéro d’accréditation ALGERAC",
+    "algeracPh": "ex. ALG-LAB-0123",
+    "algeracHelp": "Pour les labos d’analyse (ISO/IEC 17025).",
+    "em": "E-mail professionnel",
+    "emMsg": "Entrez votre e-mail professionnel.",
+    "emPh": "ex. nom@entreprise.dz",
+    "emBad": "Entrez un e-mail comme nom@entreprise.dz.",
+    "ph": "Téléphone de l’entreprise",
+    "phPh": "ex. +213 29 12 34 56",
+    "pw": "Mot de passe",
+    "pwMsg": "Choisissez un mot de passe d’au moins 8 caractères.",
+    "pwHelp": "Au moins 8 caractères, avec des lettres et des chiffres.",
+    "pwWeak": "Utilisez au moins 8 caractères avec des lettres et des chiffres.",
+    "docsL": "Envoyez la preuve que votre entreprise existe. Notre équipe lit chaque document.",
+    "docs": {
+      "rc_extract": [
+        "Extrait du registre du commerce (RC)",
+        "PDF ou photo, de moins de 3 mois."
+      ],
+      "tax_card": [
+        "Carte fiscale (NIF)",
+        "La carte indiquant votre NIF."
+      ],
+      "authorization_letter": [
+        "Lettre d’habilitation",
+        "Sur papier à en-tête, signée par un responsable de site ou HSE, à votre nom."
+      ],
+      "algerac_accreditation": [
+        "Certificat d’accréditation ALGERAC",
+        "Portée ISO/IEC 17025 couvrant l’analyse d’hydrocarbures ou de sols. Les recycleurs sans labo peuvent passer cette étape et travailler avec un labo accrédité."
+      ],
+      "environmental_permit": [
+        "Autorisation d’exploitation environnementale",
+        "[À confirmer avec les autorités : l’autorisation requise pour traiter ces déchets.]"
+      ]
+    },
+    "fileHelp": "PDF, JPG ou PNG, 5 Mo maximum.",
+    "fileBad": "Utilisez un fichier PDF, JPG ou PNG de 5 Mo maximum.",
+    "back": "Retour",
+    "next": [
+      "Continuer vers l’entreprise",
+      "Continuer vers les documents",
+      "Créer le compte"
+    ],
+    "skipDocs": "Passer les documents pour l’instant",
+    "whyH": "Pourquoi nous vérifions",
+    "whyP": "N’importe qui peut prétendre être une compagnie pétrolière. Ce que vous pouvez faire dépend de ce que nous avons confirmé.",
+    "levels": [
+      [
+        "Constructeurs",
+        "Code e-mail + RC et NIF. Ensuite vous pouvez demander des devis."
+      ],
+      [
+        "Compagnies pétrolières",
+        "Code e-mail + RC et NIF + une lettre signée par un responsable de site ou HSE + un appel au standard public de l’entreprise. Ensuite vous pouvez déclarer des déchets."
+      ],
+      [
+        "Labos et recycleurs",
+        "Tout ce qui précède + une accréditation ALGERAC (ISO/IEC 17025) pour les labos d’analyse. Ensuite vous pouvez signer des certificats."
+      ]
+    ],
+    "doneOver": "Compte créé",
+    "doneH": "Merci. Votre compte est prêt.",
+    "tl": {
+      "created": "Compte créé",
+      "docs": "Documents reçus",
+      "docsLater": "Documents : ajoutez-les depuis votre compte",
+      "check": "Vérification des documents par notre équipe",
+      "checkT": "En général 1 à 2 jours ouvrés. Nous comparons votre RC et votre NIF aux registres officiels.",
+      "call": "Appel au standard de votre entreprise",
+      "callT": "Nous appelons le numéro public de l’entreprise, pas celui saisi, pour confirmer que vous y travaillez.",
+      "verified": "Compte vérifié",
+      "verifiedT": "Votre badge passe à « Vérifié » et toutes les actions se débloquent."
+    },
+    "look": "Explorer en attendant",
+    "errExists": "Un compte utilise déjà cet e-mail. Connectez-vous, ou utilisez un autre e-mail.",
+    "errNif": "Une autre entreprise utilise déjà ce NIF. Vérifiez-le, ou laissez-le vide pour l’instant.",
+    "errConfirm": "Vérifiez vos e-mails : cliquez sur le lien envoyé pour terminer la création du compte.",
+    "errRate": "Trop de tentatives. Attendez une minute, puis réessayez.",
+    "errGeneric": "Nous n’avons pas pu créer le compte. Vérifiez les champs et réessayez.",
+    "uploadFail": "Certains documents n’ont pas pu être envoyés. Ajoutez-les depuis votre compte.",
+    "signedIn": "Vous avez déjà un compte.",
+    "emFree": "Utilisez l’e-mail de l’entreprise, pas une adresse personnelle (Gmail, Yahoo…).",
+    "authT": "Je confirme être habilité à agir pour cette entreprise, et que les documents sont authentiques.",
+    "authErr": "Cochez la case pour confirmer que vous pouvez agir pour cette entreprise.",
+    "optional": "(facultatif)"
+  },
+  "forgot": {
+    "title": "Réinitialiser le mot de passe.",
+    "lede": "Entrez l’e-mail de votre compte entreprise. S’il existe, nous envoyons un lien pour choisir un nouveau mot de passe.",
+    "submit": "Envoyer le lien",
+    "sent": "Si un compte utilise cet e-mail, un lien de réinitialisation arrive. Vérifiez votre boîte de réception.",
+    "newTitle": "Choisissez un nouveau mot de passe.",
+    "newPw": "Nouveau mot de passe",
+    "save": "Enregistrer le mot de passe",
+    "saved": "Mot de passe modifié. Vous êtes connecté.",
+    "expired": "Ce lien a expiré. Demandez-en un nouveau.",
+    "link": "Mot de passe oublié ?"
+  },
+  "adminP": {
+    "over": "Équipe C.L.A.Y.",
+    "h1": "Vérification des entreprises.",
+    "lede": "N’approuvez une entreprise qu’après avoir lu ses documents et appelé son standard public.",
+    "fPending": "Non vérifiées",
+    "fVerified": "Vérifiées",
+    "fRejected": "Refusées",
+    "fAll": "Toutes",
+    "filterAria": "Filtrer les entreprises par statut",
+    "th": [
+      "Entreprise",
+      "Type",
+      "Inscription",
+      "Documents",
+      "Statut",
+      "Action"
+    ],
+    "open": "Examiner",
+    "emptyB": "Aucune entreprise ici",
+    "emptyT": "Les nouvelles inscriptions apparaissent dans « Non vérifiées ».",
+    "back": "Vérification des entreprises",
+    "company": "Entreprise",
+    "rc": "RC",
+    "nif": "NIF",
+    "nis": "NIS",
+    "algerac": "N° ALGERAC",
+    "phone": "Téléphone",
+    "domain": "Domaine e-mail",
+    "users": "Utilisateurs",
+    "docs": "Documents",
+    "noDocs": "Aucun document envoyé pour l’instant.",
+    "openDoc": "Ouvrir",
+    "approveDoc": "Approuver",
+    "rejectDoc": "Refuser",
+    "called": "Standard public de l’entreprise appelé",
+    "approve": "Approuver l’entreprise",
+    "reject": "Refuser avec motif",
+    "reason": "Motif",
+    "reasonMsg": "Expliquez pourquoi, pour que l’entreprise puisse corriger.",
+    "reasonPh": "ex. L’extrait de RC date de plus de 3 mois.",
+    "approved": "{name} est vérifiée. Nous lui avons envoyé un e-mail.",
+    "rejected": "{name} a été refusée.",
+    "saved": "Enregistré.",
+    "docStatus": {
+      "pending": "À vérifier",
+      "approved": "Approuvé",
+      "rejected": "Refusé"
+    }
+  },
+  "account2": {
+    "docsH": "Vos documents",
+    "docsP": "Ajoutez vos documents de vérification. Notre équipe les contrôle puis vérifie votre compte.",
+    "upload": "Envoyer",
+    "uploaded": "Document envoyé. Notre équipe va le vérifier.",
+    "none": "Non envoyé",
+    "sitesH": "Vos sites",
+    "sitesP": "Position de vos champs, puits ou usine. Seuls vous et l’équipe C.L.A.Y. voyez les coordonnées exactes ; les labos voient une position arrondie.",
+    "siteName": "Nom du site",
+    "lat": "Latitude",
+    "lng": "Longitude",
+    "latPh": "ex. 31,68",
+    "lngPh": "ex. 6,07",
+    "addSite": "Enregistrer le site",
+    "siteSaved": "Site enregistré.",
+    "siteErr": "Entrez un nom, et la latitude/longitude en chiffres (ou laissez les deux vides).",
+    "detailsH": "Informations de l’entreprise",
+    "detailsP": "Informations facultatives qui accélèrent la vérification.",
+    "saveDetails": "Enregistrer",
+    "detailsSaved": "Informations enregistrées.",
+    "pwH": "Changer le mot de passe",
+    "pwSave": "Enregistrer le mot de passe",
+    "pwSaved": "Mot de passe modifié.",
+    "notVerified": "Non vérifié",
+    "admin": "Ouvrir la vérification des entreprises"
+  }
+}

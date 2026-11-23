@@ -1,0 +1,4 @@
+-- C.L.A.Y. seed: intentionally empty. No demo companies or users are created.
+-- Create real accounts through /signup, then make the first admin with:
+--   update public.profiles set is_admin = true
+--   where user_id = (select id from auth.users where email = 'you@your-company.dz');

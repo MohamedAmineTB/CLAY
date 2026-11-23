@@ -39,3 +39,26 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# QA scratch
+qa/tmp/
+!.env.example
+
+# tests and local tooling
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+supabase/.temp/
+supabase/.branches/
+
+# local keys
+*.pem
+*.key
+.env*.local
+
+# handoff material (kept outside the repo)
+/design-reference/
+/docs/
+/CLAUDE_CODE_PROMPT.md
+/START_HERE.md
