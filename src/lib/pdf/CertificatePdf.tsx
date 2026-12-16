@@ -41,7 +41,7 @@ export function CertificatePdf({ b, m, locale }: { b: CertData; m: Msgs; locale:
           <View style={s.hd}><Text>{m.batch.certificate} {c.cert_number}</Text><Text style={s.muted}>{date} · {b.lab?.name ?? ''}</Text></View>
           <View style={s.grid}>
             <View style={s.cell}><Text style={s.k}>{m.batch.oilBefore}</Text><Text style={s.v}>{Number(c.oil_before_pct)} %</Text></View>
-            <View style={s.cell}><Text style={s.k}>{m.batch.oilAfter}</Text><Text style={[s.v, { color: G }]}>{Number(c.oil_after_pct)} %</Text><Text style={[s.k, { marginTop: 4 }]}>[legal limit] %</Text></View>
+            <View style={s.cell}><Text style={s.k}>{m.batch.oilAfter}</Text><Text style={[s.v, { color: G }]}>{Number(c.oil_after_pct)} %</Text><Text style={[s.k, { marginTop: 4 }]}>{m.batch.limit.replace(/<[^>]+>/g, '')}</Text></View>
             <View style={s.cell}><Text style={s.k}>{m.batch.metals}</Text><Text style={s.v}>{L.metals[c.heavy_metals]}</Text></View>
             <View style={s.cell}><Text style={s.k}>{m.batch.treatment}</Text><Text style={s.v}>{L.treatment[c.treatment]}</Text></View>
           </View>

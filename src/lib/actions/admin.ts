@@ -5,6 +5,7 @@ import { z } from 'zod';
 import { createClient } from '@/lib/supabase/server';
 import { sendMail } from '@/lib/email';
 import { requireActor, dbError, type ActionResult } from './common';
+import { siteUrl } from '@/lib/site';
 
 /** Approve / reject a company. Admin only (checked here AND in admin_set_company_status(), which writes audit_log). */
 export async function setCompanyStatus(input: unknown): Promise<ActionResult> {
@@ -20,7 +21,7 @@ export async function setCompanyStatus(input: unknown): Promise<ActionResult> {
   const supabase = await createClient();
   const { data: emails, error } = await supabase.rpc('admin_set_company_status', { p_company: p.data.companyId, p_status: p.data.status, p_reason: p.data.reason ?? null });
   if (error) return { ok: false, error: dbError('setCompanyStatus', error) };
-  const site = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000';
+  const site = siteUrl();
   if (p.data.status === 'verified') {
     await sendMail({ to: (emails as string[]) ?? [], subject: 'C.L.A.Y.: your company is verified', text: `Your company account on C.L.A.Y. is verified. Every action is now unlocked: ${site}/${p.data.locale}/start` });
   } else if (p.data.status === 'rejected') {

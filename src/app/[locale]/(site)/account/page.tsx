@@ -3,6 +3,7 @@ import { redirect } from 'next/navigation';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { getAccount } from '@/lib/auth';
 import { createClient } from '@/lib/supabase/server';
+import { failIf } from '@/lib/must';
 import { signOut } from '@/lib/actions/auth';
 import { ROLE_HOME } from '@/lib/guards';
 import { DOCS_FOR } from '@/lib/domain';
@@ -24,11 +25,12 @@ export default async function AccountPage({ params }: PageProps<'/[locale]/accou
   const tc = await getTranslations('common');
 
   const supabase = await createClient();
-  const [{ data: me }, { data: docs }, { data: sites }] = await Promise.all([
+  const [{ data: me, error: e1 }, { data: docs, error: e2 }, { data: sites, error: e3 }] = await Promise.all([
     supabase.rpc('my_account').maybeSingle<Details & { rejection_reason: string | null }>(),
     supabase.from('verification_documents').select('id, kind, status, reviewer_note, created_at').eq('company_id', account.companyId).order('created_at', { ascending: false }),
     supabase.from('sites').select('id, name, lat, lng').eq('company_id', account.companyId).order('created_at'),
   ]);
+  failIf('account', e1, e2, e3);
   const verified = account.status === 'verified';
 
   return (

@@ -4,7 +4,10 @@ import { useEffect, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { toast } from '@/lib/toast';
 
-export type Stats = { months: { month: string; tons: number }[]; total_t: number; certified: number; by_type: Record<string, number>; by_use: Record<string, number> };
+export type Stats = {
+  months: { month: string; tons: number }[]; total_t: number; certified: number; by_type: Record<string, number>; by_use: Record<string, number>;
+  recycled_batches?: number; in_progress_t?: number;
+};
 
 const TYPES = [
   { k: 'cuttings_obm', c: '#0E6B57' }, { k: 'cuttings_wbm', c: '#3fa384' }, { k: 'sludge', c: '#c97a2b' }, { k: 'mud', c: '#1a4f91' },
@@ -111,8 +114,8 @@ export function ImpactClient({ locale, s12, s6 }: { locale: string; s12: Stats; 
         <section className="kpis" aria-label={t('kpisAria')}>
           <div className="kpi"><p className="n" id="k1" ref={k1}>0 t</p><p className="c">{t('k1')}</p></div>
           <div className="kpi"><p className="n" id="k2" ref={k2}>0</p><p className="c">{t('k2')}</p></div>
-          <div className="kpi"><p className="n">[X]</p><p className="c">{t('k3')}</p></div>
-          <div className="kpi"><p className="n">[X] t</p><p className="c">{t('k4')}</p></div>
+          <div className="kpi"><p className="n">{sp(Number(s.recycled_batches ?? 0))}</p><p className="c">{t('k3')}</p></div>
+          <div className="kpi"><p className="n">{sp(Math.round(Number(s.in_progress_t ?? 0)))} t</p><p className="c">{t('k4')}</p></div>
         </section>
 
         <div className="sec split">

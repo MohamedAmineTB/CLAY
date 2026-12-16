@@ -9,6 +9,7 @@ import { DOC_KINDS, MAX_UPLOAD_BYTES, UPLOAD_TYPES } from '@/lib/domain';
 import { signupSchema, optionalNif, optionalNis, optionalRc, optionalAlgerac, optionalPhone } from '@/lib/validation';
 import { routing } from '@/i18n/routing';
 import { requireActor, dbError, decimal, type ActionResult } from './common';
+import { siteUrl } from '@/lib/site';
 
 export type SignUpError = 'invalid' | 'free_email' | 'exists' | 'nif_taken' | 'rate' | 'confirm' | 'server';
 
@@ -29,7 +30,7 @@ export async function signUp(input: unknown): Promise<{ ok: true; signedIn: bool
   }
   const v = parsed.data;
   const supabase = await createClient();
-  const site = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000';
+  const site = siteUrl();
   const { data, error } = await supabase.auth.signUp({
     email: v.email,
     password: v.password,

@@ -1,5 +1,6 @@
 import 'server-only';
 import { createClient } from '@/lib/supabase/server';
+import { failIf } from '@/lib/must';
 import type { Product } from '@/app/[locale]/(site)/shop/ShopClient';
 
 type ProductRow = {
@@ -10,16 +11,18 @@ type ProductRow = {
 /** Public product list + maker names + passport codes (all public data). */
 export async function loadProducts(locale: string): Promise<Product[]> {
   const supabase = await createClient();
-  const { data } = await supabase.from('products')
+  const { data, error } = await supabase.from('products')
     .select('id, category, name_en, name_fr, spec_en, spec_fr, unit, price_dzd, waste_t_per_unit, texture, source_batch_id, maker_company_id')
     .order('created_at', { ascending: false }).limit(200);
+  failIf('products', error);
   const rows = (data ?? []) as ProductRow[];
   const makers = [...new Set(rows.map((r) => r.maker_company_id))];
   const batches = rows.map((r) => r.source_batch_id).filter((x): x is string => !!x);
-  const [{ data: cos }, { data: pass }] = await Promise.all([
-    makers.length ? supabase.from('companies').select('id, legal_name').in('id', makers) : Promise.resolve({ data: [] }),
-    batches.length ? supabase.from('passports').select('code, batch_id').in('batch_id', batches) : Promise.resolve({ data: [] }),
+  const [{ data: cos, error: e1 }, { data: pass, error: e2 }] = await Promise.all([
+    makers.length ? supabase.from('companies').select('id, legal_name').in('id', makers) : Promise.resolve({ data: [], error: null }),
+    batches.length ? supabase.from('passports').select('code, batch_id').in('batch_id', batches) : Promise.resolve({ data: [], error: null }),
   ]);
+  failIf('product makers', e1, e2);
   const name = new Map((cos ?? []).map((c: { id: string; legal_name: string }) => [c.id, c.legal_name]));
   const code = new Map((pass ?? []).map((p: { code: string; batch_id: string }) => [p.batch_id, p.code]));
   return rows.map((r) => ({

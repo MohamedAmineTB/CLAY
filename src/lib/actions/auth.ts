@@ -6,6 +6,7 @@ import { createClient } from '@/lib/supabase/server';
 import { routing } from '@/i18n/routing';
 import { allow, clientIp } from '@/lib/ratelimit';
 import { passwordSchema, safeNextPath } from '@/lib/validation';
+import { siteUrl } from '@/lib/site';
 
 export type SignInState = { error: 'invalid' | 'rate' | 'missing' | null };
 export type SimpleState = { ok: boolean; error: 'invalid' | 'rate' | 'weak' | 'expired' | 'server' | null };
@@ -47,7 +48,7 @@ export async function requestPasswordReset(_prev: SimpleState, form: FormData): 
   const ip = await clientIp();
   if (!allow(`reset:${ip}`, 5, 600_000) || !allow(`reset:${email.data}`, 3, 600_000)) return { ok: false, error: 'rate' };
   const supabase = await createClient();
-  const site = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000';
+  const site = siteUrl();
   const { error } = await supabase.auth.resetPasswordForEmail(email.data, {
     redirectTo: `${site}/api/auth/callback?next=/${locale}/reset-password`,
   });
