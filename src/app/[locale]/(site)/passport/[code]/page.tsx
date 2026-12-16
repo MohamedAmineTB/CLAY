@@ -61,7 +61,7 @@ export default async function PassportPage({ params }: PageProps<'/[locale]/pass
             <dt>{t('cert')}</dt><dd>{c?.cert_number ?? t('unknown')}</dd>
             <dt>{t('maker')}</dt><dd>{p.maker ?? t('unknown')}</dd>
             <dt>{t('product')}</dt><dd>{p.product ? (locale === 'fr' ? p.product.name_fr : p.product.name_en) : t('unknown')}</dd>
-            <dt>{t('recycled')}</dt><dd>{p.recycled_content_pct != null ? `${Number(p.recycled_content_pct)} %` : '[value] %'}</dd>
+            <dt>{t('recycled')}</dt><dd>{p.recycled_content_pct != null ? `${Number(p.recycled_content_pct)} %` : '—'}</dd>
             <dt>{tb('source')}</dt><dd>{p.batch_code}</dd>
             <dt>{tb('status')}</dt><dd>{tb(`passStatus.${p.status}`)}</dd>
           </dl>

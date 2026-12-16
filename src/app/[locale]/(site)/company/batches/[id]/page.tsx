@@ -7,6 +7,7 @@ import { requireArea, PendingBanner } from '@/lib/guards';
 import { Tag, type BatchStatus } from '@/components/site/ui';
 import { BatchActions, RouteFill, CopyButton } from './BatchClient';
 import '@/styles/batch.css';
+import { siteUrl } from '@/lib/site';
 
 export const metadata: Metadata = { title: 'Batch — C.L.A.Y.' };
 
@@ -37,7 +38,8 @@ export default async function BatchPage({ params }: PageProps<'/[locale]/company
 
   const supabase = await createClient();
   const valid = z.uuid().safeParse(id).success;
-  const { data } = valid ? await supabase.rpc('batch_detail', { p_batch: id }) : { data: null };
+  const { data, error } = valid ? await supabase.rpc('batch_detail', { p_batch: id }) : { data: null, error: null };
+  if (error) throw new Error(`batch_detail failed: ${error.message}`);
   const b = data as Detail | null;
   if (!b) {
     return (
@@ -54,6 +56,9 @@ export default async function BatchPage({ params }: PageProps<'/[locale]/company
   const allDone = maxIdx === 5;
   const fraction = allDone ? 1 : nowIdx / 5;
   const trucks = b.events.reduce((a, e) => a + (e.truck_loads ?? 0), 0);
+  const listedAt = evFor('listed')?.at ?? b.events[0]?.at;
+  const recycledAt = evFor('recycled')?.at;
+  const days = listedAt ? Math.max(0, Math.round((new Date(recycledAt ?? new Date()).getTime() - new Date(listedAt).getTime()) / 86400000)) : null;
   const c = b.certificate;
   const use = c?.safe_use ?? null;
   const safe = c && use !== 'none';
@@ -68,7 +73,7 @@ export default async function BatchPage({ params }: PageProps<'/[locale]/company
     }
   };
 
-  const site = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000';
+  const site = siteUrl();
   const qr = b.passport ? await QRCode.toDataURL(`${site}/${locale}/passport/${b.passport.code}`, { margin: 1, width: 224, color: { dark: '#111111', light: '#ffffff' } }) : null;
   const statusTags: BatchStatus[] = c && b.status !== 'certified' && b.status !== 'disposal' ? ['certified', b.status] : [b.status];
   const back = account.role === 'lab' ? { href: `/${locale}/lab`, label: t('crumbLab') } : { href: `/${locale}/company`, label: t('crumb') };
@@ -179,7 +184,7 @@ export default async function BatchPage({ params }: PageProps<'/[locale]/company
                       <img src={qr ?? ''} alt={t('qrAria')} width={100} height={100} />
                     </a>
                     <dl className="pfacts">
-                      <dt>{t('recycled')}</dt><dd>{b.passport.recycled_content_pct != null ? `${Number(b.passport.recycled_content_pct)} %` : '[value] %'}</dd>
+                      <dt>{t('recycled')}</dt><dd>{b.passport.recycled_content_pct != null ? `${Number(b.passport.recycled_content_pct)} %` : '—'}</dd>
                       <dt>{t('source')}</dt><dd>{b.public_code}</dd>
                       <dt>{t('labCert')}</dt><dd>{c?.cert_number ?? '—'}</dd>
                       <dt>{t('madeBy')}</dt><dd>{b.lab?.name ?? '—'}</dd>
@@ -208,8 +213,8 @@ export default async function BatchPage({ params }: PageProps<'/[locale]/company
           <div className="sh"><h2 className="h2" id="imh" style={{ fontSize: 'clamp(34px,4vw,56px)' }}>{t('outH')}</h2><a className="pill w" href={`/${locale}/impact`}>{t('seeImpact')}</a></div>
           <div className="kpis">
             <div className="kpi" data-reveal="fade"><p className="n" data-to={Number(b.quantity_t)} data-suf=" t">{Number(b.quantity_t)} t</p><p className="c">{t('kept')}</p></div>
-            <div className="kpi" data-reveal="fade" data-d="90"><p className="n">[X]</p><p className="c">{t('willBe')}</p></div>
-            <div className="kpi" data-reveal="fade" data-d="180"><p className="n">[X] t</p><p className="c">{t('co2')}</p></div>
+            <div className="kpi" data-reveal="fade" data-d="90"><p className="n">{maxIdx + 1} / {STEPS.length}</p><p className="c">{t('willBe')}</p></div>
+            <div className="kpi" data-reveal="fade" data-d="180"><p className="n">{days ?? '—'}</p><p className="c">{recycledAt ? t('co2') : t('co2SoFar')}</p></div>
           </div>
         </div></div>
       </section>

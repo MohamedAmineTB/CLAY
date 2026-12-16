@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { createClient } from '@/lib/supabase/server';
+import { failIf } from '@/lib/must';
 import { requireArea, PendingBanner } from '@/lib/guards';
 import type { BatchStatus } from '@/components/site/ui';
 import { LabTabs } from './LabTabs';
@@ -19,7 +20,8 @@ export default async function LabPage({ params }: PageProps<'/[locale]/lab'>) {
   if (panel) return panel;
 
   const supabase = await createClient();
-  const { data } = await supabase.rpc('lab_jobs');
+  const { data, error } = await supabase.rpc('lab_jobs');
+  failIf('lab_jobs', error);
   type Raw = { request_id: string | null; batch_id: string; public_code: string; waste_type: string; quantity_t: number;
     company_name: string; site_name: string; asked_at: string; kind: 'request' | 'plant'; status: BatchStatus; has_certificate: boolean };
   const now = new Date().getTime();
@@ -27,7 +29,8 @@ export default async function LabPage({ params }: PageProps<'/[locale]/lab'>) {
     requestId: r.request_id, batchId: r.batch_id, code: r.public_code, waste: r.waste_type, qty: Number(r.quantity_t),
     from: `${r.company_name} · ${r.site_name}`, askedDays: Math.max(0, Math.floor((now - new Date(r.asked_at).getTime()) / 86_400_000)), kind: r.kind, status: r.status, hasCert: r.has_certificate,
   }));
-  const { data: acc } = await supabase.from('verification_documents').select('id').eq('company_id', account.companyId).eq('kind', 'algerac_accreditation').eq('status', 'approved').limit(1);
+  const { data: acc, error: accError } = await supabase.from('verification_documents').select('id').eq('company_id', account.companyId).eq('kind', 'algerac_accreditation').eq('status', 'approved').limit(1);
+  failIf('accreditation', accError);
 
   return (
     <main className="wrap pg-lab">

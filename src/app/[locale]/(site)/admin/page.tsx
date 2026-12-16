@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { createClient } from '@/lib/supabase/server';
+import { failIf } from '@/lib/must';
 import { requireArea } from '@/lib/guards';
 import { Chev } from '@/components/site/ui';
 
@@ -20,7 +21,8 @@ export default async function AdminPage({ params, searchParams }: PageProps<'/[l
   const f = (['pending', 'verified', 'rejected', 'all'] as const).find((x) => x === sp.f) ?? 'pending';
 
   const supabase = await createClient();
-  const { data } = await supabase.rpc('admin_companies', { p_status: f === 'all' ? null : f });
+  const { data, error } = await supabase.rpc('admin_companies', { p_status: f === 'all' ? null : f });
+  failIf('admin_companies', error);
   const rows = (data ?? []) as Row[];
   const fmt = (s: string) => new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'short', year: 'numeric' }).format(new Date(s));
   const label = { pending: t('fPending'), verified: t('fVerified'), rejected: t('fRejected'), all: t('fAll') };
