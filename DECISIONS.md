@@ -74,3 +74,22 @@ fonts and animations are unchanged; these notes cover how, and the few places wh
 - **Certificate PDF** is rendered on request by `/api/certificates/[batchId]` after the database confirms the reader may see the batch. Nothing is stored in a bucket.
 - **The public passport** is served by `passport_public()`, which returns only public fields.
 - **Sign-up in one pass** (owner's request): only email, password, account type and company name are required. The company row is created by a database trigger when the user is confirmed. With "Confirm email" off, that happens immediately.
+
+## December 2026 update
+
+- **Demo data is back.** `supabase/seed.sql` creates three verified demo companies (oil company,
+  lab, builder), 9 batches at every stage, certificates, products and passports. It stops if the
+  data is already there, so it is safe to run twice. Demo password: `clay-demo-2026` (public on
+  purpose, it is a demo).
+- **Demo panel** on `/login` shows those three logins when `NEXT_PUBLIC_DEMO_MODE=true`.
+  `DEMO_ACCOUNTS` can replace them. A button fills the form and signs in.
+- **Placeholders replaced.** Batch page tiles now show tracking steps done and days from listing to
+  recycled, read from the batch's own events. Impact page shows recycled batches and tons with a lab
+  now (new fields in `impact_stats`). Values we do not have yet say so in words ("check pending",
+  "agreed with the recycler") or show "—", instead of `[X]` markers.
+- **Errors are shown, not hidden.** A failed database read used to show zeros or empty lists. Now it
+  opens an error page with a **Try again** button (`src/lib/must.ts`, `error.tsx`).
+- **Hosting.** `.env.production` holds only the public Supabase URL and publishable key, so a Vercel
+  deploy needs no settings. The site address falls back to Vercel's production address.
+- **Keep-alive.** A GitHub Action pings the database every three days so the free project does not pause.
+

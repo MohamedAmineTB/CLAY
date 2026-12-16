@@ -11,6 +11,31 @@ C.L.A.Y. (**C**ollect · **L**ab-test · **A**pprove · **Y**ield) is a B2B mark
 Built with Next.js 16 (App Router), Supabase (Postgres, Auth, Storage, Row Level Security),
 next-intl (English and French), Tailwind CSS v4, Leaflet, @react-pdf/renderer, Zod, Playwright and Vitest.
 
+## Try it
+
+The live demo database already has sample companies and batches. On `/en/login`, press one of
+the **Try a demo account** buttons, or sign in by hand. Password for all three: `clay-demo-2026`.
+
+| Account | Email | What you can do |
+|---|---|---|
+| Oil company | `ops@petro-demo.dz` | List waste, follow 9 batches from the well to the brick |
+| Lab / recycler | `lab@labo-demo.dz` | Accept test requests, sign certificates, sell products |
+| Builder | `builder@batir-demo.dz` | Browse certified products, request quotes |
+
+## Put it online (free)
+
+1. Sign in to [Vercel](https://vercel.com) with GitHub and choose **Add New → Project**.
+2. Import this repository and press **Deploy**. Nothing to fill in: the public Supabase settings
+   are in `.env.production`, and email links use Vercel's address automatically.
+
+Optional: set `NEXT_PUBLIC_SITE_URL` in Vercel if you add your own domain, and
+`NEXT_PUBLIC_DEMO_MODE=false` to hide the demo buttons.
+
+**Keeping the database awake.** A free Supabase project pauses after about a week with no use.
+The GitHub Action `.github/workflows/keep-supabase-awake.yml` asks the database for the impact
+numbers every three days so the demo stays up. If it was paused anyway, press **Restore** in the
+Supabase dashboard.
+
 ## Run it locally
 
 You need **Node.js 22+**. For a local database you also need **Docker Desktop** and the
@@ -34,7 +59,8 @@ With a **cloud project** instead: `supabase link --project-ref <ref>` then `supa
 | `NEXT_PUBLIC_SUPABASE_URL` | Project URL (public) |
 | `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | Publishable / anon key (public; RLS protects the data) |
 | `NEXT_PUBLIC_SITE_URL` | Address of the site, used in email links and QR codes |
-| `NEXT_PUBLIC_DEMO_MODE` | `false` in production |
+| `NEXT_PUBLIC_DEMO_MODE` | `true` shows the demo account buttons on `/login`; `false` for real use |
+| `DEMO_ACCOUNTS` | Optional. Other demo logins, as `role:email:password` separated by commas |
 | `RESEND_API_KEY`, `EMAIL_FROM` | Optional. Without them, notification emails are only logged (no content) |
 
 No service-role or secret key is needed: the app runs every query as the signed-in user, and
@@ -93,7 +119,7 @@ src/
   proxy.ts                  Locale routing + Supabase session refresh
 supabase/
   migrations/               Schema, RLS, workflow functions (apply in order)
-  seed.sql                  Empty on purpose (no demo accounts)
+  seed.sql                  Demo companies, batches and the three demo logins
 tests/
   e2e/                      Playwright (routes, security)
   unit/                     Vitest

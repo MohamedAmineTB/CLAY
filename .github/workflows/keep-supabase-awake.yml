@@ -1,0 +1,25 @@
+# Free Supabase projects pause after about a week with no use, which takes the demo site down.
+# This asks the database for the public impact numbers every three days so it stays awake.
+name: Keep Supabase awake
+
+on:
+  schedule:
+    - cron: '17 6 */3 * *'
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ask the database for the impact numbers
+        env:
+          # Public values (the same ones the website ships to every visitor).
+          SUPABASE_URL: ${{ vars.SUPABASE_URL || 'https://loagzczinzzuplexosnc.supabase.co' }}
+          SUPABASE_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY || 'sb_publishable_cUfUj95Nb0rFLeM2fFwdmQ_DwlnfYsZ' }}
+        run: |
+          curl --fail --silent --show-error --max-time 60 \
+            -X POST "$SUPABASE_URL/rest/v1/rpc/impact_stats" \
+            -H "apikey: $SUPABASE_KEY" \
+            -H "Content-Type: application/json" \
+            -d '{}' > /dev/null
+          echo "Supabase answered."
