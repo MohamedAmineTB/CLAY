@@ -43,6 +43,7 @@ next-env.d.ts
 # QA scratch
 qa/tmp/
 !.env.example
+!.env.production
 
 # tests and local tooling
 /test-results/
