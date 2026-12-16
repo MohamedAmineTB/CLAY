@@ -3,6 +3,7 @@ import { redirect } from 'next/navigation';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { getAccount } from '@/lib/auth';
 import { safeNextPath } from '@/lib/validation';
+import { demoAccounts } from '@/lib/demo';
 import { LoginForm } from './LoginForm';
 import '@/styles/login.css';
 
@@ -21,7 +22,7 @@ export default async function LoginPage({ params, searchParams }: PageProps<'/[l
 
   return (
     <main className="wrap pg-login">
-      <LoginForm locale={locale} next={next} />
+      <LoginForm locale={locale} next={next} demo={demoAccounts()} />
     </main>
   );
 }
