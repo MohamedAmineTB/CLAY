@@ -37,7 +37,7 @@ fonts and animations are unchanged; these notes cover how, and the few places wh
 - **Supabase cloud instead of local.** This machine has no Docker or Supabase CLI. With the owner's
   OK, a cloud project `clay-platform` (eu-west-3, Paris) was created. Every schema change is also a
   file in `supabase/migrations/`, so `supabase db reset` reproduces it locally once Docker is installed.
-- **Helper functions live in schema `private`**, which the Data API doesn't expose. The prompt's
+- **Helper functions live in schema `private`**, which the Data API doesn't expose. The planned
   `current_role()` is named `private.current_company_role()` because `current_role` is a reserved
   word in Postgres.
 - **Private columns are hidden with column grants, not only RLS.** For example, anon and other

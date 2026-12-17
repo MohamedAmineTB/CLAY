@@ -101,7 +101,7 @@ test.describe('app', () => {
  * (see README → "Delete test accounts").
  */
 test.describe('signed-in roles', () => {
-  test.skip(!process.env.E2E_ACCOUNTS, 'Set E2E_ACCOUNTS=1 once supabase/manual/apply_all.sql is applied');
+  test.skip(!process.env.E2E_ACCOUNTS, 'Set E2E_ACCOUNTS=1 to run the signed-in role tests');
 
   async function signUp(email: string, role: string, name: string) {
     const api = await pwRequest.newContext();

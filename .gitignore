@@ -41,7 +41,6 @@ yarn-error.log*
 next-env.d.ts
 
 # QA scratch
-qa/tmp/
 !.env.example
 !.env.production
 
@@ -58,7 +57,5 @@ supabase/.branches/
 *.key
 .env*.local
 
-# handoff material (kept outside the repo)
+# design prototype (kept outside the repo)
 /design-reference/
-/START_HERE.md
-AGENTS.md

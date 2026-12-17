@@ -195,5 +195,4 @@ tests/
   unit/                     Vitest
 ```
 
-See `DECISIONS.md` for design and implementation choices, `SECURITY_REPORT.md` for the security
-review and `QA_REPORT.md` for test results.
+See `DECISIONS.md` for design and implementation choices.
