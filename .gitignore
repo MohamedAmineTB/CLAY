@@ -60,6 +60,5 @@ supabase/.branches/
 
 # handoff material (kept outside the repo)
 /design-reference/
-/docs/
-/CLAUDE_CODE_PROMPT.md
 /START_HERE.md
+AGENTS.md
