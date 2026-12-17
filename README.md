@@ -1,5 +1,7 @@
 # C.L.A.Y. — From the oil field to the brick
 
+[![CI](https://github.com/MohamedAmineTB/CLAY/actions/workflows/ci.yml/badge.svg)](https://github.com/MohamedAmineTB/CLAY/actions/workflows/ci.yml)
+
 **[Live demo](https://clay-orpin-eight.vercel.app)**
 
 <p align="center">
@@ -65,6 +67,12 @@ C.L.A.Y. puts every batch through the same four steps, and nobody skips the lab:
   screen readers, reduced motion)
 - Row-level security in the database: each company only sees its own data
 
+## Screenshots
+
+| Oil company dashboard | Batch tracking and certificate | Shop for builders |
+|---|---|---|
+| ![Oil company dashboard listing waste batches and their status](docs/screenshots/company-dashboard.png) | ![Batch OL-2490 with its six tracking steps and lab certificate](docs/screenshots/batch-tracking.png) | ![Shop with certified bricks and blocks and a quote panel](docs/screenshots/shop.png) |
+
 ## Tech stack
 
 | Area | Tools |
@@ -77,6 +85,24 @@ C.L.A.Y. puts every batch through the same four steps, and nobody skips the lab:
 | Validation | Zod |
 | Tests | Vitest (unit), Playwright (end-to-end) |
 | Hosting | Vercel and Supabase (free tiers) |
+
+## Architecture
+
+```
+Browser ──► Next.js on Vercel ──► Supabase (PostgreSQL + Auth + Storage)
+            Server Components      Row Level Security on every table
+            Server Actions         Workflow functions for state changes
+```
+
+- **No secret key in the app.** Every query runs as the signed-in user with the public key, so
+  the database's row-level security policies decide what each company can read and write.
+- **Server Actions** check the session, the role, the company's verification and the input
+  (Zod) before they call the database.
+- **State changes go through database functions** (request a test, sign a certificate, move a
+  batch to the next step), so a batch can only move forward in the right order and only by the
+  right company.
+- **Public pages** (impact, product passports) read through database functions that return only
+  public fields, never a company's private data.
 
 ## Demo accounts
 
@@ -162,6 +188,9 @@ npm test              # Vitest unit tests
 npm run build && npm start   # production build on :3000, then in another terminal:
 npm run test:e2e      # Playwright, desktop and mobile, English and French
 ```
+
+GitHub Actions runs lint, type checks, unit tests and a production build on every push and
+pull request (`.github/workflows/ci.yml`).
 
 Playwright checks every route and link, the security headers, and what an anonymous visitor can
 reach through the public API key. The signed-in role tests create users named
