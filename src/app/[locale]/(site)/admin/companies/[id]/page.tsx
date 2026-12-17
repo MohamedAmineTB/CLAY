@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { z } from 'zod';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { createClient } from '@/lib/supabase/server';
+import { failIf } from '@/lib/must';
 import { requireArea } from '@/lib/guards';
 import { AdminCompanyClient, type AdminCompany, type AdminDoc } from './AdminCompanyClient';
 
@@ -17,10 +18,11 @@ export default async function AdminCompanyPage({ params }: PageProps<'/[locale]/
   const t = await getTranslations('adminP');
 
   const supabase = await createClient();
-  const [{ data: list }, { data: docs }] = await Promise.all([
+  const [{ data: list, error: e1 }, { data: docs, error: e2 }] = await Promise.all([
     supabase.rpc('admin_companies', { p_status: null }),
     supabase.from('verification_documents').select('id, kind, status, reviewer_note, created_at').eq('company_id', id).order('created_at', { ascending: false }),
   ]);
+  failIf('admin company', e1, e2);
   const c = ((list ?? []) as AdminCompany[]).find((x) => x.id === id);
   if (!c) notFound();
 

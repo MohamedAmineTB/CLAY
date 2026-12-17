@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { createClient } from '@/lib/supabase/server';
+import { failIf } from '@/lib/must';
 import { requireArea, PendingBanner } from '@/lib/guards';
 import type { BatchStatus } from '@/components/site/ui';
 import { LabTabs } from '../LabTabs';
@@ -19,7 +20,8 @@ export default async function FindWastePage({ params }: PageProps<'/[locale]/lab
   if (panel) return panel;
 
   const supabase = await createClient();
-  const { data } = await supabase.rpc('marketplace_batches');
+  const { data, error } = await supabase.rpc('marketplace_batches');
+  failIf('marketplace_batches', error);
   type Raw = { batch_id: string; public_code: string; waste_type: string; quantity_t: number; status: BatchStatus; oil_content_pct: number | null;
     safe_use: string | null; site_name: string; waste_code: string | null; distance_km: number | null; approx_lat: number | null; approx_lng: number | null;
     requested: boolean; plant_lat: number | null; plant_lng: number | null };
@@ -30,7 +32,8 @@ export default async function FindWastePage({ params }: PageProps<'/[locale]/lab
     lat: r.approx_lat, lng: r.approx_lng, requested: r.requested,
   }));
   // The plant position comes from the lab's own site (only the lab and admins can read it).
-  const { data: plant } = await supabase.from('sites').select('lat, lng').eq('company_id', account.companyId).not('lat', 'is', null).order('created_at').limit(1).maybeSingle();
+  const { data: plant, error: plantError } = await supabase.from('sites').select('lat, lng').eq('company_id', account.companyId).not('lat', 'is', null).order('created_at').limit(1).maybeSingle();
+  failIf('plant site', plantError);
 
   return (
     <main className="wrap pg-marketplace">

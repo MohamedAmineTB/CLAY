@@ -43,6 +43,7 @@ next-env.d.ts
 # QA scratch
 qa/tmp/
 !.env.example
+!.env.production
 
 # tests and local tooling
 /test-results/
@@ -59,6 +60,5 @@ supabase/.branches/
 
 # handoff material (kept outside the repo)
 /design-reference/
-/docs/
-/CLAUDE_CODE_PROMPT.md
 /START_HERE.md
+AGENTS.md

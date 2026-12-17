@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { createClient } from '@/lib/supabase/server';
+import { failIf } from '@/lib/must';
 import { requireArea, PendingBanner } from '@/lib/guards';
 import type { BatchStatus } from '@/components/site/ui';
 import { CompanyClient, type CompanyRow } from './CompanyClient';
@@ -17,12 +18,13 @@ export default async function CompanyPage({ params }: PageProps<'/[locale]/compa
   if (panel) return panel;
 
   const supabase = await createClient();
-  const { data } = await supabase
+  const { data, error } = await supabase
     .from('batches')
     .select('id, public_code, waste_type, quantity_t, status, created_at, sites(name), certificates(safe_use)')
     .eq('company_id', account.companyId)
     .order('created_at', { ascending: false })
     .limit(500);
+  failIf('batches', error);
 
   type Raw = { id: string; public_code: string; waste_type: string; quantity_t: number; status: BatchStatus;
     sites: { name: string } | null; certificates: { safe_use: string } | { safe_use: string }[] | null };

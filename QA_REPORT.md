@@ -39,12 +39,12 @@ Reduced motion (home): identical to the prototype (pause button hidden, content 
 
 ## Not done yet, and why
 
-The Claude Code session was not allowed to write to the Supabase database: every write was declined automatically, even after approval. Until `supabase/manual/apply_all.sql` is applied:
+The database migrations could not be applied from the development environment during this pass. Until `supabase/manual/apply_all.sql` is applied:
 
 - the two earlier test accounts still exist in Supabase Auth (they're removed from the code, seed and notes; Storage was already empty)
 - sign-up, listing waste, lab requests, certificates, quotes and admin approval can't save anything (pages load, actions return a generic error)
 - the manual browser walkthrough (sign up as oil company and lab, use each page, sign out) and the signed-in Playwright role tests are pending
 - the visual check of the company and lab pages is pending
-- design-reference/, docs/, CLAUDE_CODE_PROMPT.md and START_HERE.md stay in place until that check passes (they are git-ignored, so they won't be pushed)
+- design-reference/ and START_HERE.md stay in place until that check passes (they are git-ignored, so they won't be pushed)
 
 No test accounts were created during this pass, so none need deleting.
