@@ -1,6 +1,6 @@
 # C.L.A.Y. — From the oil field to the brick
 
-**[Live demo](LIVE_LINK)**
+**[Live demo](https://clay-orpin-eight.vercel.app)**
 
 <p align="center">
   <a href="https://github.com/MohamedAmineTB/CLAY/raw/main/docs/clay-explainer.mp4">
