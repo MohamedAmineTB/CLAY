@@ -2,6 +2,14 @@
 
 **[Live demo](LIVE_LINK)**
 
+<p align="center">
+  <a href="docs/clay-explainer.mp4">
+    <img src="docs/clay-explainer-poster.jpg" alt="C.L.A.Y. explainer video: collect, lab-test, approve, yield" width="300">
+  </a>
+  <br>
+  <a href="docs/clay-explainer.mp4"><b>▶ Watch the 40-second explainer</b></a>
+</p>
+
 C.L.A.Y. (**C**ollect · **L**ab-test · **A**pprove · **Y**ield) is a B2B marketplace that turns
 oil-drilling waste into certified building materials. It connects oil companies, accredited labs
 and recyclers, and builders on one platform, and tracks every batch of waste from the well site
